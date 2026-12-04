@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:20:54.745Z",
+  "updated": "2026-12-04T23:26:20.873Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
@@ -15,16 +15,28 @@
       "siteUrl": "https://feng.ifeng.com"
     },
     {
-      "id": "FL-29852772f308",
-      "date": "2026-12-01",
-      "dateISO": "Tue, 01 Dec 2026 22:59:37 GMT",
-      "ts": 1796165977000,
+      "id": "FL-6a30f6ad897e",
+      "date": "2026-12-02",
+      "dateISO": "Wed, 02 Dec 2026 01:10:00 GMT",
+      "ts": 1796173800000,
       "scope": "dom",
       "type": "geo",
-      "title": "重庆涪陵区发生3.0级地震 震源深度7公里 - 华龙网",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQLWVMOEVrYzNZUDFwdnlDOF9sRlIwSXloaXBtSHRXNHRMSV9QQjBfWTV4WnJUZlJLYjdOTkxKMDZvejFpOXZOc0tPUFZhV0RlZVdDc1lWS1VHeW1SRkxheGV1Wl85VFZzUkhV?oc=5",
-      "site": "华龙网",
-      "siteUrl": "https://www.cqnews.net"
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证 - 智源社区",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81bzNneVVIbGE5WXdtemJ6X0VGUnBJM0daLXQydkR2VUM1Tm9ZVXBmUXZ1b0tXT01oUUpVWm91R3k5VW5BeFN2RA?oc=5",
+      "site": "智源社区",
+      "siteUrl": "https://hub.baai.ac.cn"
+    },
+    {
+      "id": "FL-1086a6137953",
+      "date": "2026-12-01",
+      "dateISO": "Tue, 01 Dec 2026 22:48:00 GMT",
+      "ts": 1796165280000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "新巨丰33亿“A+H”并购未了局：收购方业绩滑坡，标的被判退市 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01VmVnUUQtRlZveXRkVlIxV3ZYUzhSRGd6RXRjVW1kSkxvWmMxUHk4MS1xenRGNHprWW1HTXpsc1UzaHJXMXJQLWpOQmc4X3V2YnZlM0Z3UWMyRUZY?oc=5",
+      "site": "证券时报网",
+      "siteUrl": "https://www.stcn.com"
     },
     {
       "id": "FL-5e9f4319f68d",
@@ -63,18 +75,6 @@
       "siteUrl": "https://www.chinanews.com.cn"
     },
     {
-      "id": "FL-f4e0615fd2e3",
-      "date": "2026-12-01",
-      "dateISO": "Tue, 01 Dec 2026 03:07:58 GMT",
-      "ts": 1796094478000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "密码学大地震！Claude内部模型连发4篇论文，改进后量子算法安全 - 安全内参",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9adE9wWE5hYnNPSUdNTlRFUVVkLW1EUl8wM0RiSHU0VmJUSFBLRXhiNDZ6a3A5aC0wRGktaUtuTkdWY2FKLWxXODEtTDUxUQ?oc=5",
-      "site": "安全内参",
-      "siteUrl": "https://www.secrss.com"
-    },
-    {
       "id": "FL-b4b8574528fe",
       "date": "2026-12-01",
       "dateISO": "Tue, 01 Dec 2026 00:21:51 GMT",
@@ -87,16 +87,17 @@
       "siteUrl": "https://yjglt.henan.gov.cn"
     },
     {
-      "id": "FL-2ed6e20925e0",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 23:59:42 GMT",
-      "ts": 1796342382000,
+      "id": "FL-EV-18d9b0620c3d",
+      "date": "2026-09-10",
+      "dateISO": "Thu, 10 Sep 2026 07:00:00 GMT",
+      "ts": 1789023600000,
       "scope": "dom",
-      "type": "geo",
-      "title": "三峡库区谭家湾滑坡变形失稳机制及降雨与库水位影响研究 - 生物通",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pMEM5V3owbW9NRG94UkFOeVA3ZjA3YmtVLWVCUGstUXRLelgyc2JSZy1FbDVNTVY1Si05ZnF4eDhZY1lsZ0JSOXZzbzlkSEk4NXVDLWNYc0pCYzdxLWVtS3ROVE1GR0NtNlJZWGNn?oc=5",
-      "site": "生物通",
-      "siteUrl": "https://www.ebiotrade.com"
+      "type": "fire",
+      "title": "青岛货轮火灾致25人遇难 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11aXI2LU1JRFpFcDB0Ym1FTm5rNGoyUktCam1GN19vQWxBZWd3M2NFMTlNZWVkT3BqRklJR2didFhQVXJ3TW00SExJV1JrcG9tU0tlWmFselZhRHNBUHc2b2tJTFJVY2diclhaYVllZzIzYkVQczJR?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn",
+      "related": 2
     },
     {
       "id": "FL-77cfdcd1b79f",
@@ -147,42 +148,6 @@
       "siteUrl": "https://m.sohu.com"
     },
     {
-      "id": "FL-50a6c44cdda3",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 13:40:04 GMT",
-      "ts": 1796305204000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "土耳其发生5.2级地震 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1Zkc3Y2U05NTks1Rm44Zk1MMnh4YmwtTXppZnd6Uzc3UUhKc2U2T3ZGRml1NVdRYk1DbExEdFFDc0RBQll0THQ2dmxGYm9jMEI1OEhqakNGbXBpS1Zvb3FFaWRJNjIxWEVNZk1lRlRMdUNYSmZGQjcxQktkbk1RRnZUSVJmYVNK?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
-      "id": "FL-d5b57e887d0d",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 13:40:03 GMT",
-      "ts": 1796305203000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "土耳其发生5.2级地震 - 央广网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43S3JxWExfVEhySGlRTERmc21fa3VId3RhcHp1Z1VtRXlibTZKakRMMzZVN1cwWncxVGdtZDZTcmJsSTAxZTFpZUNnZXcwQUsta3pnX2s1TWtfVldxajRlaXVKUEJFQXVl?oc=5",
-      "site": "央广网",
-      "siteUrl": "https://news.cnr.cn"
-    },
-    {
-      "id": "FL-ad8c7167a53f",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 12:36:54 GMT",
-      "ts": 1796301414000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "土耳其发生5.2级地震，震源深度10千米 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hb0JiOUZuTlZGMTRBcHFVaC1pMnpXQUp0alNzOU5kWkxzY2hRaFFmY0hVR3h4Q0tCY0ZNbUFDOGM1WVM5MWdEUkhGSGg0aWlDM2poOFFnU1hhc2llUUE?oc=5",
-      "site": "京报网",
-      "siteUrl": "https://news.bjd.com.cn"
-    },
-    {
       "id": "FL-e5edcad85a33",
       "date": "2026-12-03",
       "dateISO": "Thu, 03 Dec 2026 12:23:47 GMT",
@@ -231,16 +196,16 @@
       "siteUrl": "https://k.sina.com.cn"
     },
     {
-      "id": "FL-ee8bc31c1425",
+      "id": "FL-a8e377bc5d8b",
       "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 09:31:00 GMT",
-      "ts": 1796290260000,
-      "scope": "dom",
+      "dateISO": "Thu, 03 Dec 2026 09:41:00 GMT",
+      "ts": 1796290860000,
+      "scope": "intl",
       "type": "geo",
-      "title": "四川成都上空鸟类集群盘旋是“地震前兆”？回应来了_新闻频道 - 厦门网",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52VVN4dHBJOFhRcmRmU01sQzVMRDBfcWdLc0lBaVE5dXMtc1hkZHg3MWtrWWtDT2JPNll1VWpGeTZlY2djM1ZlVVA1M0RIcmpPdk9OdVRLNDhQTy1pU181dVBka1I?oc=5",
-      "site": "厦门网",
-      "siteUrl": "https://news.xmnn.cn"
+      "title": "尼泊尔宣布今年8月泥石流灾害3915名失踪者全数遇难 - www.hkcna.hk",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FUGNUdmo0cjVoOWpVUDAzTWdZekV2M2NpbU0xelhTdkRwVzE0VUNYVkluaGJfREstdGxkdXZJcjRRRzBIY2RXZVhaazF4WW9jdEt6aVBLU25teXhMenZlMFliQklEd1hvZkdIazRxZw?oc=5",
+      "site": "www.hkcna.hk",
+      "siteUrl": "https://www.hkcna.hk"
     },
     {
       "id": "FL-612086dadc63",
@@ -279,18 +244,6 @@
       "siteUrl": "https://www.cls.cn"
     },
     {
-      "id": "FL-1bdbca48bd98",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 05:18:00 GMT",
-      "ts": 1796275080000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "圣何塞地震3-1休斯敦迪纳摩，贾德两球，布达破门 - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VaEt3WWI3U2xYbEVQZWs5ZE1fUWlVcDZPckRmZ2EtdmlYUHZxNC1lNFg1Z3JQc3paUUVnVURVRENrUzZoTTc3bFY0NXZ2ejgxMlNYejRjWQ?oc=5",
-      "site": "懂球帝",
-      "siteUrl": "https://m.dongqiudi.com"
-    },
-    {
       "id": "FL-5a9b49aad724",
       "date": "2026-12-03",
       "dateISO": "Thu, 03 Dec 2026 05:08:29 GMT",
@@ -301,30 +254,6 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zS1ZpdFdnNHl3YVVNaDc0UXJLblNMaFBpSlAtSS11VzFnN25ERFlUMTI2aGN4REtuSmdZYmxKU20zSjJkX2xXWTFRWmFjSmd5aFhTZWh4VUVOcjNkNkZ0QmpJY1BraDZV?oc=5",
       "site": "中国新闻网",
       "siteUrl": "https://www.chinanews.com.cn"
-    },
-    {
-      "id": "FL-0670db7825b4",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 04:51:12 GMT",
-      "ts": 1796273472000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "尼泊尔宣布泥石流灾害中失踪的3915人全部遇难 - 新浪新闻_手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnM194bnBtZzNTZGhKdGFWT3pzcllZQy1ESUxWMUhEQW5OWXBQYTZwZkZNU1N5Y1Fyb0ZONm5RLUpqdnk2YkhwS1NaeFVmZTN0Tl9KaWJEZ3dfc04zNVZfYjRDWFhXdVZEV1hTdlRpSHQtSEdxS1p0Vw?oc=5",
-      "site": "新浪新闻_手机新浪网",
-      "siteUrl": "https://news.sina.cn"
-    },
-    {
-      "id": "FL-5181b2eeeca7",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 04:04:00 GMT",
-      "ts": 1796270640000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "半场战报：圣何塞地震1-1休斯敦迪纳摩，贾德建功，卢卡斯-哈尔特破门 - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZUE41RjlCcnFyaWRxSldobUpmd0YtVU1Zanl4bmhvUkFUU2FvWFNKUjFLTnl6NlJMeFI0dmYxektYeWJOMXZ2YzVKQ1lmNzdQbXh3U2VMTQ?oc=5",
-      "site": "懂球帝",
-      "siteUrl": "https://m.dongqiudi.com"
     },
     {
       "id": "FL-44dae3edbcfb",
@@ -377,14 +306,26 @@
     {
       "id": "FL-32ba7f9a741b",
       "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 02:52:46 GMT",
-      "ts": 1796266366000,
+      "dateISO": "Thu, 03 Dec 2026 03:10:10 GMT",
+      "ts": 1796267410000,
       "scope": "intl",
       "type": "geo",
       "title": "澳大利亚汤斯维尔附近海域发生5.2级地震 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zRk5WUDlDLVRPaVdFVE9pRFdLSjE4ajV0RG54Zk1yWld2azJCWTMtOFYtWExFb2VRNWhwMzNsbFZQWUFtdi0zM3lyLWJfMHJDVnh5U01JS0tpTnVLSUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR2luR2lUR0YxbVAyZVBKZHpIV3lxTldUR0h0ZzAxWS1BOU1PMGcweGRDMVM4VGlwRmFibTdkdHZXbllpclJla3JoOVhnZTlqZzkwVkYzQUdXMHdGVUZTT25iR1NiMmNHUHppeGlNVWtrS3hpRGlFNThkM1FEc2V4RHFxS3lyaTgwMzlsZ0VsOUc0R00?oc=5",
       "site": "京报网",
-      "siteUrl": "https://news.bjd.com.cn"
+      "siteUrl": "https://xinwen.bjd.com.cn"
+    },
+    {
+      "id": "FL-a8106d5f5729",
+      "date": "2026-12-03",
+      "dateISO": "Thu, 03 Dec 2026 02:45:55 GMT",
+      "ts": 1796265955000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "尼泊尔宣布泥石流灾害中失踪的3915人全部遇难，3292人为尼泊尔公民，623人为外国人 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5ZU9HMXRJUWR1RHN6MmMyVzFxTGk4ZXJQUjh1STFlRGZzSWNjUWRlcHhOeTFTTkctX0hBNVFTMlE4LV84ZFliQ05nUE4?oc=5",
+      "site": "凤凰网",
+      "siteUrl": "https://feng.ifeng.com"
     },
     {
       "id": "FL-d6af9a1d4ffe",
@@ -399,6 +340,30 @@
       "siteUrl": "https://feng.ifeng.com"
     },
     {
+      "id": "FL-b5ee65fd4843",
+      "date": "2026-12-03",
+      "dateISO": "Thu, 03 Dec 2026 02:34:33 GMT",
+      "ts": 1796265273000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "尼泊尔：泥石流灾害中失踪的3915人全部遇难，其中623人为外国人 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03RTFyRFBnMnZNOTFBR2tqeVg0SE5YTFhhSWp3eWkxS2UyaGpXZFk3b0tLNVZSeHNlLV93SmN5cnhPZ1E3MUo5b2VTS0NkMlp2ZXc?oc=5",
+      "site": "Sohu",
+      "siteUrl": "https://www.sohu.com"
+    },
+    {
+      "id": "FL-3015ca4dacf8",
+      "date": "2026-12-03",
+      "dateISO": "Thu, 03 Dec 2026 02:29:51 GMT",
+      "ts": 1796264991000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "尼泊尔宣布泥石流灾害中失踪的3915人全部遇难 - 大河财立方",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pWUcweU9OZ3hObDlkNTRTOFdidEtMZjdSa0tiQW1VYVhoblY4OURrMm9IWE5DNVpnZEl1SWtYeEprcURsbHlFV1pndTZ5NkZyWF9JOGxHaw?oc=5",
+      "site": "大河财立方",
+      "siteUrl": "https://www.dahecube.com"
+    },
+    {
       "id": "FL-2302b9e81583",
       "date": "2026-12-03",
       "dateISO": "Thu, 03 Dec 2026 02:25:12 GMT",
@@ -409,18 +374,6 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wemNpMXU1Wm0yZVNHNDBRaFRIWHV2QWtHN2ZjM3dvRzBHcE1qSllKM2wydTJmaURHMGFSUXNpQ2NhUFN5NUZwNml2QU9iZkFLYVRZeUZURXpIZE9XaTZTUUQ0VWIxUmh3?oc=5",
       "site": "中国新闻网",
       "siteUrl": "https://www.chinanews.com.cn"
-    },
-    {
-      "id": "FL-71d64ab47304",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 02:12:00 GMT",
-      "ts": 1796263920000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "圣何塞地震vs休斯敦迪纳摩：维尔纳、贾德首发，埃雷拉、麦圭尔出战 - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SSUI2UElvWVpRMWhJaFJJWTVmWFRJa3ZXRGFKbUZsOFpKYkhPRnJ5ZGJtTmliR2xTak8yRF9xbnJzZDdCS1psejZaWTByem42R3dtNHhlbw?oc=5",
-      "site": "懂球帝",
-      "siteUrl": "https://m.dongqiudi.com"
     },
     {
       "id": "FL-7e7dfcc53ee7",
@@ -445,19 +398,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0RJbEVGVHhQNFVmYktEclV4ai1Lc0tKQ2JDZ0I4Q0FHYlRBWEdMM2YyNHUxUTBVeW01MlFzYUxJWjNFQjRuaWJhMnp6R00yVVpGTFNGbTU0MG8yUkFuQjc3YXpKRzlLQ2FGTExMLTktVlZ4aUZBMDRMdjJUbkhZTFpuWVdNRGIx?oc=5",
       "site": "Sohu",
       "siteUrl": "https://m.sohu.com"
-    },
-    {
-      "id": "FL-EV-f283a898090a",
-      "date": "2026-09-06",
-      "dateISO": "Sun, 06 Sep 2026 07:00:00 GMT",
-      "ts": 1788678000000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "西藏吉隆泥石流灾害已致43人遇难 519人失联 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XN003bFBVNjVHZTJrZ2VVN2JMaFVWMUlLbTBzQjZSQUhCWi1kTFhlcVlxc3ZCS2hVWFNkY2RyNV9lZVEtUnhPSDRQc2M4dndBS0prOHdnUEF4ejd5cXpnbUtZSTZUWmlyNGJrcUh6bzF6MVE0ODF3?oc=5",
-      "site": "新华网",
-      "siteUrl": "https://www.news.cn",
-      "related": 17
     },
     {
       "id": "FL-36cc2d076639",
@@ -496,28 +436,65 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-539a7312dab6",
-      "date": "2026-11-30",
-      "dateISO": "Mon, 30 Nov 2026 03:45:02 GMT",
-      "ts": 1796010302000,
+      "id": "FL-EV-f283a898090a",
+      "date": "2026-09-07",
+      "dateISO": "Mon, 07 Sep 2026 07:00:00 GMT",
+      "ts": 1788764400000,
       "scope": "dom",
       "type": "geo",
-      "title": "拉特群岛发生7.4级地震 震源深度10千米 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEelNkZnRhSXJCMXRCd0liUG1QZTVkNlRrUDJwWGV0NHE2M3BRVWJ4Y0pVd0laWEswSFI4d2VjUWFuQm4tODRVMG1KWVFYSzI5TkFPZmVxbzB0Z1VKZzBYR29EdEhiZUVrUVlraG1vLXpkUXVsTTk1bw?oc=5",
-      "site": "央视网",
-      "siteUrl": "https://news.cctv.com"
+      "title": "吉隆县泥石流灾害应急救援指挥部举行中外媒体见面会 - 人民日报",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVi1IZmJMTUdVZFAwTFp1OHJqQWRmWmNxdl9Wb2ZjZ1NfQ0RpM2FyQ1FkQmwxSU8yZEJBX1l6WmhKZXQ1YVFNMURfTE9jRTBEdnQxX2lqMkNycUJ6bE1fTG5rUmlLc2d3d0VWMzQzMmJ6ZkgwLXNUbW1QNUJqVGFMYg?oc=5",
+      "site": "人民日报",
+      "siteUrl": "https://paper.people.com.cn",
+      "related": 32
     },
     {
-      "id": "FL-c12b5cf2f843",
+      "id": "FL-a9391d5ca50d",
       "date": "2026-12-04",
-      "dateISO": "Fri, 04 Dec 2026 16:03:36 GMT",
-      "ts": 1796400216000,
+      "dateISO": "Fri, 04 Dec 2026 23:04:47 GMT",
+      "ts": 1796425487000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "斐济群岛以南海域发生6.4级地震，震源深度600千米 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnJCNVlkM3FQcUt0NkdxRzg3WDJDckhyVk5BQmNFT0t5VFFlYzRsTU1RZUJHNFh4YndPbTdUZ3ZHRFdiVFNrRGh5R0pCS3VrSnhKMEE0RW5qbFdIVkZ2cDdtQ0g5QkRKaV8tc2FrOHpaQlRMOHdDeTRsaVU4cEdMVjV3V3pxZDJl?oc=5",
+      "site": "Sohu",
+      "siteUrl": "https://m.sohu.com"
+    },
+    {
+      "id": "FL-ad69981fceeb",
+      "date": "2026-12-04",
+      "dateISO": "Fri, 04 Dec 2026 21:59:00 GMT",
+      "ts": 1796421540000,
       "scope": "dom",
       "type": "geo",
-      "title": "马天宇听豆浆8块一碗瞳孔地震，砍价被无视 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00Z3Y3TjFCMUlONjlNbkoxQXRSN25ZaVg0WXptbTc5V1d0bnFBUmhUVEpVc21rTFF6b09lbEJIb3EzZ29UYXctVkZ6M291VHpZTjI1amN6RmtsR1RMaDUwQWhtNWgzOHRwNENRZWR1dTJudw?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://k.sina.com.cn"
+      "title": "12月5日猪价：跌猛了！猪价“滑坡”下跌，跌跌不休？ - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUhVaHo2ODJnaTRadGk4QWs2VXVocElNVTQyYlg4X0duTjB0RnBnM1N4ZVgwT3JZalNNSEVORDhBak90bVJ6MDBuc0hMZUFLS2hTQ0tWakxSUlVJX0Zub0k1alVPZFA2eUpLTDZhUHpFcXdSeXc5dHltb3FQc1RMQ2xWbllzWDYydHJ4cQ?oc=5",
+      "site": "Sohu",
+      "siteUrl": "https://m.sohu.com"
+    },
+    {
+      "id": "FL-8c14dd0b20c1",
+      "date": "2026-12-04",
+      "dateISO": "Fri, 04 Dec 2026 20:02:48 GMT",
+      "ts": 1796414568000,
+      "scope": "dom",
+      "type": "weather",
+      "title": "【视频】女生暴雪夜被困在阿勒泰，晚上住车里怎么熬 - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43cWtJZ3FrbWVNdG8zbVNNamYzZmNaa1JsSFFHU0YzbUZfWW1YQ054QnZIcXk1UEZoemxFVnROTGNzellHTERFS1oyak1qakkyWEpHVHFkUzJ0aXM?oc=5",
+      "site": "汽车之家",
+      "siteUrl": "https://chejiahao.autohome.com.cn"
+    },
+    {
+      "id": "FL-365429b0acf1",
+      "date": "2026-12-04",
+      "dateISO": "Fri, 04 Dec 2026 15:09:00 GMT",
+      "ts": 1796396940000,
+      "scope": "dom",
+      "type": "collapse",
+      "title": "康伟与黄乐的算力帝国崩塌 鸠占鹊巢后前景几何 - 财新",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YWkhaV29qMGVFbXhqZXVSN2RvazFVZHNBazZ6MEJLUjVrZ0VOZ28tclZFVTRWU3Q0RHJiSjc4NXdBWXpuV0tPaHBDN19ORzJTenNyMzEtV29Mclo3aHRORQ?oc=5",
+      "site": "财新",
+      "siteUrl": "https://wenews.caixin.com"
     },
     {
       "id": "FL-5cbaf92fec01",
@@ -566,18 +543,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51ZG9oUjBwdENSUXhWdldOZS1iVHE5c0EwMzZ1UzA1eVRLbkV0Q01yY3IyZUdFWDZnd1BiODFtejN6Vk9TdkVSdUZrNFFJRDhENWhHamxxS0w?oc=5",
       "site": "Jiemian.com",
       "siteUrl": "https://www.jiemian.com"
-    },
-    {
-      "id": "FL-9c3f40e7e060",
-      "date": "2026-12-04",
-      "dateISO": "Fri, 04 Dec 2026 10:59:35 GMT",
-      "ts": 1796381975000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "惠城区河南岸街道开展地震应急综合演练 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUFEzdXNMdERsT3Z3cWlyQlFwMEljOG9OQmxyaEVpeGtRWFBlYjBWdnBSRnh4R3FydmpnOUIyWXktU0dmcy1pdEROM3hEVWRrTmNkX1JUa2drQkNhZ0l3MGh0MVZPN3NDM0tlS0VnbzY1TTktNW5NNUNRdDJ6T0M1T2thNjV3enVfUWVyOQ?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://m.sohu.com"
     },
     {
       "id": "FL-670e7964deac",
@@ -676,6 +641,30 @@
       "siteUrl": "https://www.zaobao.com.sg"
     },
     {
+      "id": "FL-5d709e421167",
+      "date": "2026-12-04",
+      "dateISO": "Fri, 04 Dec 2026 06:48:05 GMT",
+      "ts": 1796366885000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "华为手机怎么开启地震预警？地震预警功能设置方法 - 中华网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCY1lhWnhCUTluNXhlT050Y1M2Q1M2bXlpMWluMFFIaE50RzRwWGY0Z2VuaHdMOE5xa3pvOUowYk4xeG5GNXhjZW11T19EdUtuMm5DWUhvSkw0dGFJbE1FVkRNTEk?oc=5",
+      "site": "中华网",
+      "siteUrl": "https://tech.china.com"
+    },
+    {
+      "id": "FL-6ede7f35b950",
+      "date": "2026-12-04",
+      "dateISO": "Fri, 04 Dec 2026 05:39:00 GMT",
+      "ts": 1796362740000,
+      "scope": "dom",
+      "type": "collapse",
+      "title": "黄仁勋“全知型”掌门人形象在国会山崩塌的一天 - 华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPazVTc29aeEkyOWx2TlpaYnBiYXJ0SmZMS1kxelpGbXlxVERzZU1WY2FndHZnblFRdkdvMUQxMEZVMGo2eFBfUlA0enkxSU9BQTh1bm4tdEFRbHV3T1hKSDlBRU95MUtlRFRxVGtYeE1WSG9vRHptMzFob0Z2RTFQZkdmVTZHdFpKWGt4Y2NvTWt4d3lSdVFQS3gwM1JqdE52NG1vQ2xvYXZ0TlA0UlNtSUZn?oc=5",
+      "site": "华尔街日报中文网",
+      "siteUrl": "https://cn.wsj.com"
+    },
+    {
       "id": "FL-69d60bb21364",
       "date": "2026-12-04",
       "dateISO": "Fri, 04 Dec 2026 05:18:00 GMT",
@@ -722,6 +711,18 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BbE83eWp0dUxWUU1kRjBxYTlFZ3lvV0xiazRnNEFLTVRIbEZ3RWIybFdnanE5UWtnRkhnU3cySjlXM1VNaGNYaE0yT0NPWFNLUGhVa1hWbi1MWHBSUU9CZtIBZkFVX3lxTE9ZMHV5aHdZOGJ6NDhUNUpPT2k5NWRGUDE2Y2UzWkprSEdhYzlTRkZLU3E2bXhSWDBES1pLSDQxOWMwdDE1MUJQaHAxTXdKVlEydHdXWVhVUGZRMk9BYnBxV1Z4cVJqUQ?oc=5",
       "site": "大紀元",
       "siteUrl": "https://www.epochtimes.com"
+    },
+    {
+      "id": "FL-519b53b4b97f",
+      "date": "2026-12-04",
+      "dateISO": "Fri, 04 Dec 2026 01:56:52 GMT",
+      "ts": 1796349412000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "尼泊尔泥石流失踪的3915人全部遇难 官方依法宣告死亡 - 中华网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQbmF5RkthcWVwUXRxSjVYRHJVVFVjcGk2WEJkZmx2bjBkaDlzQ3k1dWdDc1dLUnF3bEdlS3d0WHR1WkZQeDk0U21UdGRDaWZsbE5aOHRYLUh2NmZfQ0tvYXBzZ3phQ2xIRC1hRVhHYUk?oc=5",
+      "site": "中华网",
+      "siteUrl": "https://news.china.com"
     }
   ]
 }
