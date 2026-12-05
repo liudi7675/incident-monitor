@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-04T23:26:20.873Z",
+  "updated": "2026-12-05T04:37:23.628Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
-      "id": "FL-626c2d16fcc1",
-      "date": "2026-12-02",
-      "dateISO": "Wed, 02 Dec 2026 21:19:59 GMT",
-      "ts": 1796246399000,
+      "id": "FL-b2d13116c5ba",
+      "date": "2026-09-16",
+      "dateISO": "Wed, 16 Sep 2026 07:00:00 GMT",
+      "ts": 1789542000000,
       "scope": "dom",
       "type": "geo",
-      "title": "青海玉树地震 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tMVNnZmVPYmlmV1BFT2I4aTB1VVBhNDAxVUt2SWNIbW8waXp5a0xkWWk3TGRRel9fUVFqbnE4cXZvYjhBbWduWHROcEU?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://feng.ifeng.com"
+      "title": "四川茂县发生山体滑坡 161名群众提前转移无伤亡 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xUmN1eHZYWThIN2IwejZLemdfc0QySHhhUmd1RnB6YmlqekI2bVJOT0RRTVZMODJnUmRicjJVMzhkRzFRWnU4VXdUT0JKdXhRUk1DTWFRTjNmc3VnR2pRU3NzQXpMSF91SjU3NGhGLXl6a2ltS0VRcVJrWkI4TkU?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-6a30f6ad897e",
+      "id": "FL-385223149ff1",
       "date": "2026-12-02",
-      "dateISO": "Wed, 02 Dec 2026 01:10:00 GMT",
-      "ts": 1796173800000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证 - 智源社区",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81bzNneVVIbGE5WXdtemJ6X0VGUnBJM0daLXQydkR2VUM1Tm9ZVXBmUXZ1b0tXT01oUUpVWm91R3k5VW5BeFN2RA?oc=5",
-      "site": "智源社区",
-      "siteUrl": "https://hub.baai.ac.cn"
+      "dateISO": "Wed, 02 Dec 2026 11:30:00 GMT",
+      "ts": 1796211000000,
+      "scope": "intl",
+      "type": "fire",
+      "title": "墨西哥南部发生6.8级地震，环太平洋火山带地震活动持续 - ArchDaily",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOenU4dHNWbmdLMDdabVZlS3RJdUZKbms2NXJCNmtmZTFER0MzcmhqdFNrbldmRU51YzhRQ0J0azVBY29qQUNVWjk4QU1NcTk5OWJoZnZNWWNra2Q3c29tb1pHbnYwLUFXLW9ubFlRdzJlM1FDcC1NOGpLdV9ObUd2N2pOcWFMY1VxaW8xT1BpNlB5UWw2RmRfeHNqQjNQVHduQ0VOQnM5UXRtNDVoV1EwSlZCbHd3aHJtcFlkOXhWRHZ6R0ZsZ1lV?oc=5",
+      "site": "ArchDaily",
+      "siteUrl": "https://www.archdaily.com"
     },
     {
       "id": "FL-1086a6137953",
@@ -87,6 +87,18 @@
       "siteUrl": "https://yjglt.henan.gov.cn"
     },
     {
+      "id": "FL-24fac1d7ac89",
+      "date": "2026-11-19",
+      "dateISO": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "ts": 1795075200000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "详讯：熊本县发生M5.7级地震 - 共同网",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kQVQ4b05FeC1PREM0Um5PMlNLOE8xRnoyNHc4YzZRU0R4UWlzb0lFb3NMQnFoTjBKWHEtZmpOQzRDenQybDk5ejdqXzJLVXoxR0JjY0d4SQ?oc=5",
+      "site": "共同网",
+      "siteUrl": "https://china.kyodonews.net"
+    },
+    {
       "id": "FL-EV-18d9b0620c3d",
       "date": "2026-09-10",
       "dateISO": "Thu, 10 Sep 2026 07:00:00 GMT",
@@ -98,18 +110,6 @@
       "site": "新华网",
       "siteUrl": "https://www.news.cn",
       "related": 2
-    },
-    {
-      "id": "FL-77cfdcd1b79f",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 23:35:21 GMT",
-      "ts": 1796340921000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "青海海南州兴海县发生3.2级地震，震源深度10千米 - Jiemian.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VYzRkRkwwRU5wWjkwMU1qZ0kzNmtQNlBmeExkdTJsQnNHczMyQ3lBZ2pvMzBGU2dCaU9peGNzMUlhXzlpNWtseU5KLVpSZmZIYUJETzlQelk?oc=5",
-      "site": "Jiemian.com",
-      "siteUrl": "https://www.jiemian.com"
     },
     {
       "id": "FL-25863cfbf0a6",
@@ -172,18 +172,6 @@
       "siteUrl": "https://www.shangbaoindonesia.com"
     },
     {
-      "id": "FL-656f6eab8507",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 11:26:15 GMT",
-      "ts": 1796297175000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "拉特群岛发生5.8级地震，震源深度20千米 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0JzSlV6bmppQVZyQWNJcVE0M1BhdnZobWU1S2ZlX0NsY1BXbTJRYU83Qkc3dUR1RTJEOGEzblltZGxTcnhiUjRLdjdmMGdzNndQVlFsaC1DZEdZZmxZcHh0Yl84M0ZFcHJzczk2Z01XTU01ZjhoWnotaVNVOEZhSElkUTZXQzN3?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
       "id": "FL-03281f08f355",
       "date": "2026-12-03",
       "dateISO": "Thu, 03 Dec 2026 10:59:00 GMT",
@@ -220,16 +208,16 @@
       "siteUrl": "https://news.rednet.cn"
     },
     {
-      "id": "FL-b1842494bb41",
+      "id": "FL-6a43dd5b617b",
       "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 08:19:00 GMT",
-      "ts": 1796285940000,
-      "scope": "dom",
+      "dateISO": "Thu, 03 Dec 2026 07:14:10 GMT",
+      "ts": 1796282050000,
+      "scope": "intl",
       "type": "geo",
-      "title": "景洪发生3.0级地震 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTjJFcXdRY3lHVWk0TGRFdVJqOUtFdkE0MTBEc1FSYU45cGVDa1I2eDU3MzA0Qlc0VVZQOU9BVWttNGNPRlA1UWpDTkFfQTlXbGFOcDZRQWhqdHpndlV3Y3N3TmZMd0tNWjF4cXcxNGsyUTNaR3ZudERqNW16ck5qZmZZQnJ3TGUwN3FlNQ?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://m.sohu.com"
+      "title": "尼泊尔泥石流灾害失踪3915人全遇难 跨境救援与重建启动 - 中华网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nRWhZRWJqcHREakx0VEVibkk3UV8yUnRfRXhHeWRqQU52TUJFdWpoSXhYd0ctY1E5SlNVS2gtWU1PamNlUGd6cGdCS09LSVh2VElLb21MUG1OUVluV0RWNGxRRlBHM1JMT1BMWFZxTTg?oc=5",
+      "site": "中华网",
+      "siteUrl": "https://news.china.com"
     },
     {
       "id": "FL-76a3766d25c3",
@@ -304,18 +292,6 @@
       "siteUrl": "https://www.8world.com"
     },
     {
-      "id": "FL-32ba7f9a741b",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 03:10:10 GMT",
-      "ts": 1796267410000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "澳大利亚汤斯维尔附近海域发生5.2级地震 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR2luR2lUR0YxbVAyZVBKZHpIV3lxTldUR0h0ZzAxWS1BOU1PMGcweGRDMVM4VGlwRmFibTdkdHZXbllpclJla3JoOVhnZTlqZzkwVkYzQUdXMHdGVUZTT25iR1NiMmNHUHppeGlNVWtrS3hpRGlFNThkM1FEc2V4RHFxS3lyaTgwMzlsZ0VsOUc0R00?oc=5",
-      "site": "京报网",
-      "siteUrl": "https://xinwen.bjd.com.cn"
-    },
-    {
       "id": "FL-a8106d5f5729",
       "date": "2026-12-03",
       "dateISO": "Thu, 03 Dec 2026 02:45:55 GMT",
@@ -340,42 +316,6 @@
       "siteUrl": "https://feng.ifeng.com"
     },
     {
-      "id": "FL-b5ee65fd4843",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 02:34:33 GMT",
-      "ts": 1796265273000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "尼泊尔：泥石流灾害中失踪的3915人全部遇难，其中623人为外国人 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03RTFyRFBnMnZNOTFBR2tqeVg0SE5YTFhhSWp3eWkxS2UyaGpXZFk3b0tLNVZSeHNlLV93SmN5cnhPZ1E3MUo5b2VTS0NkMlp2ZXc?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://www.sohu.com"
-    },
-    {
-      "id": "FL-3015ca4dacf8",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 02:29:51 GMT",
-      "ts": 1796264991000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "尼泊尔宣布泥石流灾害中失踪的3915人全部遇难 - 大河财立方",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pWUcweU9OZ3hObDlkNTRTOFdidEtMZjdSa0tiQW1VYVhoblY4OURrMm9IWE5DNVpnZEl1SWtYeEprcURsbHlFV1pndTZ5NkZyWF9JOGxHaw?oc=5",
-      "site": "大河财立方",
-      "siteUrl": "https://www.dahecube.com"
-    },
-    {
-      "id": "FL-2302b9e81583",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 02:25:12 GMT",
-      "ts": 1796264712000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "尼泊尔宣布泥石流灾害中失踪的3915人全部遇难 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wemNpMXU1Wm0yZVNHNDBRaFRIWHV2QWtHN2ZjM3dvRzBHcE1qSllKM2wydTJmaURHMGFSUXNpQ2NhUFN5NUZwNml2QU9iZkFLYVRZeUZURXpIZE9XaTZTUUQ0VWIxUmh3?oc=5",
-      "site": "中国新闻网",
-      "siteUrl": "https://www.chinanews.com.cn"
-    },
-    {
       "id": "FL-7e7dfcc53ee7",
       "date": "2026-12-03",
       "dateISO": "Thu, 03 Dec 2026 01:47:29 GMT",
@@ -388,16 +328,16 @@
       "siteUrl": "https://www.cls.cn"
     },
     {
-      "id": "FL-b1146e391e63",
-      "date": "2026-12-03",
-      "dateISO": "Thu, 03 Dec 2026 01:21:57 GMT",
-      "ts": 1796260917000,
+      "id": "FL-a016dc202339",
+      "date": "2026-10-01",
+      "dateISO": "Thu, 01 Oct 2026 07:00:00 GMT",
+      "ts": 1790838000000,
       "scope": "dom",
       "type": "geo",
-      "title": "青海玉树州囊谦县发生3.1级地震 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0RJbEVGVHhQNFVmYktEclV4ai1Lc0tKQ2JDZ0I4Q0FHYlRBWEdMM2YyNHUxUTBVeW01MlFzYUxJWjNFQjRuaWJhMnp6R00yVVpGTFNGbTU0MG8yUkFuQjc3YXpKRzlLQ2FGTExMLTktVlZ4aUZBMDRMdjJUbkhZTFpuWVdNRGIx?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://m.sohu.com"
+      "title": "云南地震台专家解读昆明4.3级地震 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IdWpkQ3ZpMTBWOUg0OVZjamFTZ3VHdWVZYXpDMDdldFJ3TlJXTWJ0dUJWUUgxUnlMeXU5Qy1ILW5qR1BjMGp6dlVhVmw4N1NxVDkyZ1JWQURrUUVtWW9JamlRUm9POWQ0U1J4UnhHUW1xQkwwWDJVeFZB?oc=5",
+      "site": "新华网",
+      "siteUrl": "http://www.yn.news.cn"
     },
     {
       "id": "FL-36cc2d076639",
@@ -412,6 +352,18 @@
       "siteUrl": "https://app.xinhuanet.com"
     },
     {
+      "id": "FL-676735fca8f3",
+      "date": "2026-07-11",
+      "dateISO": "Sat, 11 Jul 2026 07:00:00 GMT",
+      "ts": 1783753200000,
+      "scope": "dom",
+      "type": "weather",
+      "title": "“巴威”已重新增强为“强台风级”！苏州应急响应提升为Ⅲ级 - 苏州市人民政府",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb09jY09WOHlCWU5PWkhlMy1EZmFiMVIxcms2UGtCQlBfbTBJd3A0THlOOHprR2lTNTFyT003UDYyUmJtdkR5NVpjTEdIMzNWLUMtYWZtUWx1cWxndVZOdjZjOXdOc0Z2ejNxR2p5ZHg1WExkaGNXaVFJb0Q5dWx4bG1YNUZiTGFudms4?oc=5",
+      "site": "苏州市人民政府",
+      "siteUrl": "http://www.suzhou.gov.cn"
+    },
+    {
       "id": "FL-7b862a9e13a6",
       "date": "2026-10-10",
       "dateISO": "Sat, 10 Oct 2026 07:00:00 GMT",
@@ -424,16 +376,76 @@
       "siteUrl": "https://www.bbc.com"
     },
     {
-      "id": "FL-447bdf282b50",
+      "id": "FL-dc999bf0eae4",
+      "date": "2026-12-05",
+      "dateISO": "Sat, 05 Dec 2026 03:40:42 GMT",
+      "ts": 1796442042000,
+      "scope": "dom",
+      "type": "weather",
+      "title": "中国气象局启动重大气象灾害（暴雪、寒潮、强对流）四级应急响应 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yNzhKYWNwZlJJU3U2SHh5WklmRWdMT0JFbUdPalRlMjdDZUNXLXNYX1JMVy1IV0JsVEtFQlpsRmRrZkdqSF9SaXFwODlfZExpWkR4ZGJkNXB2c254WnpPdw?oc=5",
+      "site": "ThePaper.cn",
+      "siteUrl": "https://www.thepaper.cn"
+    },
+    {
+      "id": "FL-025b7eaceb5c",
+      "date": "2026-12-05",
+      "dateISO": "Sat, 05 Dec 2026 03:33:37 GMT",
+      "ts": 1796441617000,
+      "scope": "dom",
+      "type": "weather",
+      "title": "中东部大范围雨雪来袭 中国气象局启动暴雪寒潮强对流四级应急响应 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByY1VwNzM4cmc2VlQwZU5FeWZuTXBJXzRycHk2eUZlWjZjbXR5UUItSUlRa1lLMW1leWh3SDFJa25vRWRESW1qV0hFOHJOLTR0UXIyVGZldGxUc3dWT2hQUkZkY2RBLUZL?oc=5",
+      "site": "中国新闻网",
+      "siteUrl": "https://www.chinanews.com.cn"
+    },
+    {
+      "id": "FL-582b1918838b",
+      "date": "2026-12-05",
+      "dateISO": "Sat, 05 Dec 2026 03:33:14 GMT",
+      "ts": 1796441594000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "西藏拉萨市墨竹工卡县发生3.0级地震，震源深度10千米 - 央视网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yZ3RvNXhBS0ZNNmZXZ2NkQmJCOTFFSzFXUWdqOTdmdFhLeFdzanloNmtBc1lqc084ODdSZXF1ZTF0MnpENll4MjZ6Z0hBT3pqS2pIY1dLa05kbzN6TlRHNGtGS2pMdXduVXFFVmM1NGdkeldvazhYaQ?oc=5",
+      "site": "央视网",
+      "siteUrl": "https://news.cctv.com"
+    },
+    {
+      "id": "FL-0e242d74472a",
+      "date": "2026-12-05",
+      "dateISO": "Sat, 05 Dec 2026 02:52:54 GMT",
+      "ts": 1796439174000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "西藏拉萨市墨竹工卡县发生3.0级地震 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0NYSGpRNEhSMU1oVGxKLVM1Wkt1WlBhRDJjRFdRQVk1ZkJkMy1tM3EzRjhUblpXWllCM1hlcVFhdkN2S3E1UTl5ODFoYVkyNUpjRFllMzNpcFR6NWpiM1Fhdlh2QjY4VHM0aTJXdGJwVVdneU5INnE4aFNJTDY3WG5HanZVdTRD?oc=5",
+      "site": "Sohu",
+      "siteUrl": "https://m.sohu.com"
+    },
+    {
+      "id": "FL-5066c4b5da24",
+      "date": "2026-12-05",
+      "dateISO": "Sat, 05 Dec 2026 00:45:00 GMT",
+      "ts": 1796431500000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "七年后地震重逢，他穿着救援服走向她，这次换她主动告白。|杨鹏丞|李柯以|艾野|黎予|告白前规则|双向暗恋_新浪新闻 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHMWtDT3FYN0VGYzRqZTNJaU1Fc3lMZGx3a3ZyYTgwNmJxOU5jSDNvYXIxOTBiQ1NoR3g4OVUtcVYtdlZuTDNHOWRfemx1amdzUWgzUXhfVTVLWDdWNHBsMERwdw?oc=5",
+      "site": "新浪网",
+      "siteUrl": "https://www.sina.cn"
+    },
+    {
+      "id": "FL-1e4f830623dd",
       "date": "2026-11-30",
-      "dateISO": "Mon, 30 Nov 2026 14:28:09 GMT",
-      "ts": 1796048889000,
+      "dateISO": "Mon, 30 Nov 2026 22:23:00 GMT",
+      "ts": 1796077380000,
       "scope": "intl",
       "type": "geo",
-      "title": "墨西哥东南部发生6.8级地震 首都有震感 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rd3JGWVhVN1JuV2xtSThUT3lMMllFa2U3clNaUTJVblgyRDhWVzM4RFZvaTY3NGU0ZmR1T2NFTVFZWDlPNVdwZ001X0pKZmstYXpjMlEzbTdUTzNRZC1kbHA1WTJJRWNKRHVJdHZwMnhIQU1VbUVBVzBrTUY3d1k?oc=5",
-      "site": "新华网",
-      "siteUrl": "https://www.news.cn"
+      "title": "墨西哥东南部发生6.8级地震，首都有震感 - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84cTY4TS03X0RwVFRGbDVGZDlNYlpZRkhNNjBWTzRtS0tQN01JVWdWUXJJa3l4SUNlakRydU5faFZNU2s2UmNrMkRPUTloXzI4V2xTazRjaEFiUQ?oc=5",
+      "site": "上观新闻",
+      "siteUrl": "https://www.jfdaily.com"
     },
     {
       "id": "FL-EV-f283a898090a",
@@ -446,19 +458,43 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVi1IZmJMTUdVZFAwTFp1OHJqQWRmWmNxdl9Wb2ZjZ1NfQ0RpM2FyQ1FkQmwxSU8yZEJBX1l6WmhKZXQ1YVFNMURfTE9jRTBEdnQxX2lqMkNycUJ6bE1fTG5rUmlLc2d3d0VWMzQzMmJ6ZkgwLXNUbW1QNUJqVGFMYg?oc=5",
       "site": "人民日报",
       "siteUrl": "https://paper.people.com.cn",
-      "related": 32
+      "related": 36
     },
     {
-      "id": "FL-a9391d5ca50d",
+      "id": "FL-97f6e336e9cb",
+      "date": "2026-10-23",
+      "dateISO": "Fri, 23 Oct 2026 07:00:00 GMT",
+      "ts": 1792738800000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "西藏发生7级强烈地震，据报至少16死、数十人受伤 - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wVHJTQWpCVHYxMWN3LThSdWZHVDg1NWFFS25oTTQ4UDQ2NzhHTk9feHNXeHAwanlKR3lYc3lMbERlWm9TYXhQRUotdk9HNF9sOXlZckt1M1pDQkRZN3lHOXdIcVZHbFXSAWxBVV95cUxNU3Nxb0NDUXB4M2pKU0pjSlVZZl9qbnFWODJJV1A5RjJwR3lPamtYR2RQOTZVa2FnZjE4SWFfNTk2blZPUkdVTDRDTzZFUmJnLWo2MjIwQ3I3ak53OEZ6ZFJ6Z3l0akZjX09GaFg?oc=5",
+      "site": "BBC",
+      "siteUrl": "https://www.bbc.com"
+    },
+    {
+      "id": "FL-880ed9016dd3",
       "date": "2026-12-04",
-      "dateISO": "Fri, 04 Dec 2026 23:04:47 GMT",
-      "ts": 1796425487000,
+      "dateISO": "Fri, 04 Dec 2026 22:59:51 GMT",
+      "ts": 1796425191000,
       "scope": "intl",
       "type": "geo",
-      "title": "斐济群岛以南海域发生6.4级地震，震源深度600千米 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnJCNVlkM3FQcUt0NkdxRzg3WDJDckhyVk5BQmNFT0t5VFFlYzRsTU1RZUJHNFh4YndPbTdUZ3ZHRFdiVFNrRGh5R0pCS3VrSnhKMEE0RW5qbFdIVkZ2cDdtQ0g5QkRKaV8tc2FrOHpaQlRMOHdDeTRsaVU4cEdMVjV3V3pxZDJl?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://m.sohu.com"
+      "title": "斐济群岛以南海域发生6.4级地震 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ecl9TcVF3eV9WR0ExVUVtNENySVNsSFNxdHVtdEhVXzc1bTF3VVA2WGhBMFpOZXFFSUIzRkk3UDFuM2RIVURYX3VXTUU2ODVwSWhGaDU3V1VRaEJWQ0E?oc=5",
+      "site": "京报网",
+      "siteUrl": "https://news.bjd.com.cn"
+    },
+    {
+      "id": "FL-a6e79ded388f",
+      "date": "2026-12-04",
+      "dateISO": "Fri, 04 Dec 2026 22:52:20 GMT",
+      "ts": 1796424740000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "斐济群岛以南海域发生6.4级地震 震源深度600公里 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85b1g1ekhMcE9RZ0VEOHQ4MUtRbnNUMHdLTm96N2ZIOTNmN2VoaGluTjRHeEZfbmczOVExZVJIZWJBNHNMWk50czBkVQ?oc=5",
+      "site": "新浪网",
+      "siteUrl": "https://wap.cj.sina.cn"
     },
     {
       "id": "FL-ad69981fceeb",
@@ -581,16 +617,16 @@
       "siteUrl": "https://m.sohu.com"
     },
     {
-      "id": "FL-192f6fb9cd4b",
+      "id": "FL-1db6ace765df",
       "date": "2026-12-04",
-      "dateISO": "Fri, 04 Dec 2026 08:45:00 GMT",
-      "ts": 1796373900000,
+      "dateISO": "Fri, 04 Dec 2026 09:18:00 GMT",
+      "ts": 1796375880000,
       "scope": "dom",
-      "type": "geo",
-      "title": "台日深化地震科研合作 優化即時資料傳輸 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WaFRjNk1kWnhkS3l3SGxkRUJzR0g4U29yblRkcE5CMktvZWhLN0h2UU5mWEJNZl9iZjZkb1FxT0RlY2FSUWN0ZGlGelhEZl9jbXZKb2FpYUdXTGotdG1xbtIBZkFVX3lxTE5XMFktSWlzUVNRQnkwclRiWEtkbHBQYnpEN240UDFXOFc0SGVsUllyYVp4QTVuMXlrc2M2TVJWaUh3QWd4S1p3RnRQZTI3bC1EVEdYUHNPaF9hbXdZOXlFVFFrd2Rmdw?oc=5",
-      "site": "大紀元",
-      "siteUrl": "https://www.epochtimes.com"
+      "type": "collapse",
+      "title": "当谎言崩塌，这滴泪是精密系统运转数年的泄压|蔡天凤|钟雅伦|邝港智|终身监禁_新浪新闻 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GcHpoN2dmTWE5YUtfdVpCeHZVcDNZanFPZjVneVVwU3M0NmpNQ2VIa28wOVFlNkllSlFaeG5SMDI1ajZlb2ZoS0szZWZabDc4M2ZSaFZZV0Z1NzlvdDhlWmI1OA?oc=5",
+      "site": "新浪网",
+      "siteUrl": "https://www.sina.cn"
     },
     {
       "id": "FL-9f8f20d5f018",
@@ -603,30 +639,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnQwa3JhZnBhbGRJVWlNeWJHSzJGbEp3X1BTb1RWWEl0NS1CNkZiaVgwUFE5NnowOXlIMHBHQm53UkdnQ041aHF5LW9makh2S0w1TXl4SHNuVHVEZzVSdkgwYzJrLXNUc256aDV2ZmFyU2R3TWltaXVLS2NiV0JiVVVZcEp4ZGJV?oc=5",
       "site": "Sohu",
       "siteUrl": "https://m.sohu.com"
-    },
-    {
-      "id": "FL-1d0639b5aa5b",
-      "date": "2026-12-04",
-      "dateISO": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "ts": 1796371200000,
-      "scope": "dom",
-      "type": "collapse",
-      "title": "大安区庙坝镇：修复坍塌田埂 解决村民出行难 - 自贡网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zSTBZanBza29OcVowTkpvN2J0bFhMYU9NbDZRaXk3MlplcExDWm9OczltWTMtZDc0Wk1PN04tZGFpVi1qblpLSmJ1WXRsdGxneXc?oc=5",
-      "site": "自贡网",
-      "siteUrl": "https://www.zgm.cn"
-    },
-    {
-      "id": "FL-44bff07ec5da",
-      "date": "2026-12-04",
-      "dateISO": "Fri, 04 Dec 2026 07:29:06 GMT",
-      "ts": 1796369346000,
-      "scope": "intl",
-      "type": "weather",
-      "title": "加萨严冬暴雨成灾 联合国秘书长吁以色列立即排除救援障碍 - SWI swissinfo.ch",
-      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxOOXhRbjhCTmV1eVYzc0VZWEZuM1pIQmtNWlVDcTk1ZTUya0tzSjNITG9UenZUQ0xZaFo3dzhQWk9leVhSU0ZKWXZ4VXIzZkpfSG9JRDZOUGNsNGNqcnMwNldOTEVfRXlTZUxCdENQaDUwSnc1SzBabHBpWE1vUmFRenV5MDA2b0g0LUhEOE9aM0o4MW9uTlpHUEt5anZsVTEweTYwa0YyVC04RXRtWEpUa3VZMk5jY1NMS0tyX3VUenhFS0VBdkY0QkhBMFhyTVVObE1QbkVJWXBjUThLN2VQMHo4eWFXQlZKTV9nWGdDM2dJcG1qcEpabThVeFRHaS1nSWIySmZKNVFCd1k2NzQxS0VmVG11dk50UWhxOE9mNF9QbUdLRkdTX0liOGphWGcxcXp4b3Vyc1JUU3FyakNoYzk0WjNwMjk1clU3SjlhcGZ0QzdhVHBxWVRLNmt3VWxITzRCNHpuTG8xbDJlOFF5QVFwc1RCekFUNDBRdUF0NVNNRzZkVDFRbDVURGNOXzB4a01J?oc=5",
-      "site": "SWI swissinfo.ch",
-      "siteUrl": "https://www.swissinfo.ch"
     },
     {
       "id": "FL-a5692acec405",
@@ -663,18 +675,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPazVTc29aeEkyOWx2TlpaYnBiYXJ0SmZMS1kxelpGbXlxVERzZU1WY2FndHZnblFRdkdvMUQxMEZVMGo2eFBfUlA0enkxSU9BQTh1bm4tdEFRbHV3T1hKSDlBRU95MUtlRFRxVGtYeE1WSG9vRHptMzFob0Z2RTFQZkdmVTZHdFpKWGt4Y2NvTWt4d3lSdVFQS3gwM1JqdE52NG1vQ2xvYXZ0TlA0UlNtSUZn?oc=5",
       "site": "华尔街日报中文网",
       "siteUrl": "https://cn.wsj.com"
-    },
-    {
-      "id": "FL-69d60bb21364",
-      "date": "2026-12-04",
-      "dateISO": "Fri, 04 Dec 2026 05:18:00 GMT",
-      "ts": 1796361480000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "西媒：前皇马后卫谈日本生活，地震时队友淡定发笑 - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Pby1xRVFaUEVWc1lCRjFENmNzRVl6dzR2UDFpb2o5STgxTkl1RmVRZHR6bnhQUFA4WEc2X2ZjWTRCbnVsT2plaFBVc1N6bEkzZlFxWW1BNA?oc=5",
-      "site": "懂球帝",
-      "siteUrl": "https://m.dongqiudi.com"
     },
     {
       "id": "FL-06695450e6d4",
