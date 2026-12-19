@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:46:52.633Z",
+  "updated": "2026-12-19T20:55:01.977Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
@@ -63,6 +63,18 @@
       "siteUrl": "https://www.hmo.gov.cn"
     },
     {
+      "id": "FL-ba0173b735c6",
+      "date": "2026-12-17",
+      "dateISO": "Thu, 17 Dec 2026 22:26:00 GMT",
+      "ts": 1797546360000,
+      "scope": "dom",
+      "type": "weather",
+      "title": "迎新一轮暴雪，湖南将低温雨雪冰冻应急响应提升为二级 - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11VEl5d3dIQ2NLWGRldnhPWmtfa09fRklDbGtBSzRUSTVRSk10ZjlHMDIxZ2s5c3NmR3BKVy03MlJnUm5tZnNpYmROcjFtZ3I2ZFVnZ1hkZ2xOZw?oc=5",
+      "site": "上观新闻",
+      "siteUrl": "https://www.jfdaily.com"
+    },
+    {
       "id": "FL-36b3e77495eb",
       "date": "2026-12-17",
       "dateISO": "Thu, 17 Dec 2026 14:46:49 GMT",
@@ -124,6 +136,18 @@
       "related": 1
     },
     {
+      "id": "FL-20939d5e635b",
+      "date": "2026-11-29",
+      "dateISO": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "ts": 1795939200000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "美国大洛杉矶地区发生5级地震及数十次余震 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RSzNyOXpiei1sUTZieGphSTJLSW5YbXdneVItLWhvNTRKTjBXc0JTR1NfcldzTXpLVlY4cjJUM2ZKX1VUeUVEdGs0V1NDV2s1My12WU1QdXFuc0dlS0kxRDRTXzhJSUNlQ2Uzd2ZEYUloTHN5MmItRHZRNFM1SDQ?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
+    },
+    {
       "id": "FL-8f1e4305dcce",
       "date": "2026-12-19",
       "dateISO": "Sat, 19 Dec 2026 15:49:38 GMT",
@@ -158,6 +182,18 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FalZrVXNJeXVIRV9vX2UzWlhrZHQ4V0NmODk3TUlua285UDFOOUNpRkoxZWQ4QlM2bDI3UzQwT2VIV2F3T1FVMkMwVUZScGpSLUhUY243WUFwNjlFbnZ1Z3E0VmxQdDl3SFg4?oc=5",
       "site": "中国甘肃网",
       "siteUrl": "https://gansu.gscn.com.cn"
+    },
+    {
+      "id": "FL-5eef7fbfc504",
+      "date": "2026-12-19",
+      "dateISO": "Sat, 19 Dec 2026 12:29:35 GMT",
+      "ts": 1797683375000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "视频丨日本发生8级或8级以上大地震概率提高，中国驻新潟总领馆紧急提醒！ - jingjiribao.cn",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fdjhtQ1pjc2VIVzlhbVBseko1Mk5oVkZ4TUtuazBSWFNiT0ZsWjM0b24zQ3JOMnU3a3ZJTjM2cXhyWm83eXVNZE1nTlpnOU10dzlPdWZQT3dTb2NNYnJveDliZw?oc=5",
+      "site": "jingjiribao.cn",
+      "siteUrl": "http://www.jingjiribao.cn"
     },
     {
       "id": "FL-eb5fb4805e28",
@@ -340,18 +376,6 @@
       "siteUrl": "https://news.lzu.edu.cn"
     },
     {
-      "id": "FL-6c00e4b13a07",
-      "date": "2026-12-19",
-      "dateISO": "Sat, 19 Dec 2026 04:16:58 GMT",
-      "ts": 1797653818000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "缅甸仰光发生地震 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRYTJ5RGoyN0xZcXM2UldkR1hQWG5SMjg0cTExMmFXUFlTeC1GVTg4Y1RuTVhVdDAtT1l6R0ZTZFZKUjlqREJiUDR5T3NzNlhmRkVXb1JIWm9TR1VwdXc?oc=5",
-      "site": "京报网",
-      "siteUrl": "https://news.bjd.com.cn"
-    },
-    {
       "id": "FL-cd919fefd015",
       "date": "2026-12-19",
       "dateISO": "Sat, 19 Dec 2026 04:16:57 GMT",
@@ -362,30 +386,6 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNURwcm83ekpKekM1anBhOXBkYlF0U2NJV0xGbzZ2ZEdGcnMxT0NfRzdWQjd3b3owTnA5eFhjck9ibllJbUg0Z0JCVkJ3c2MxelVkRFN2U2dTcjR1VEpWQWY1UHJoWjBSREdoTUNLU3JGaUlhVmtzUmc5UHZjWHFsag?oc=5",
       "site": "北京日报",
       "siteUrl": "https://mobile.bjd.com.cn"
-    },
-    {
-      "id": "FL-247fb39f6c73",
-      "date": "2026-12-19",
-      "dateISO": "Sat, 19 Dec 2026 03:37:00 GMT",
-      "ts": 1797651420000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "北海道地震上調至7.4級 中方籲僑民防範 - TDM",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ2Z1eVpsY3dkeE5zVkhtbld1V3Zzc0ppc0RFcmcySDJaTEhoNVhvYUJLNVpFSWM0T3F4TWhiTlNVdzdpb2Z0aFVheUVvZ1J4czV2NDQ3azIwaTF1X1BibGtBbk5sTVFtb19CS19ma1VMSFpCN0RfSFlfTGt3NFhfdHd2bw?oc=5",
-      "site": "TDM",
-      "siteUrl": "https://www.tdm.com.mo"
-    },
-    {
-      "id": "FL-3113d504bc28",
-      "date": "2026-12-19",
-      "dateISO": "Sat, 19 Dec 2026 03:29:49 GMT",
-      "ts": 1797650989000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "我驻新潟总领馆提醒领区中国公民注意防范地震：未来1周内，发生8级或8级以上大地震概率相对提高丨C视频 - 四川新闻",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FQmhqMUpyZllLb2ZYaVlOeWxybnBXbGpJLWtUWC1BYVFsRHYzR3E1dGFkRHRadnNVeEk0VG45NWhYMTV5NWtybENyalNha3dYd3VGZmpXMEg4WWRxOFJ1WWY5RQ?oc=5",
-      "site": "四川新闻",
-      "siteUrl": "https://sichuan.scol.com.cn"
     },
     {
       "id": "FL-e74ec674d899",
@@ -436,18 +436,6 @@
       "siteUrl": "https://china.kyodonews.net"
     },
     {
-      "id": "FL-4b05032d1a12",
-      "date": "2026-12-19",
-      "dateISO": "Sat, 19 Dec 2026 00:51:27 GMT",
-      "ts": 1797641487000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "（外代一线）秘鲁山体滑坡遇难人数升至21人 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPel9uaVVsQW0wVzh5TEh6Snlkb0xfZmlDRUdaN1hpTnFJR0s3ejNjZzNpM2xYTHRiNDdKYk5oV1RUaEdBcmJ6X2E1LXVDZ1pzM1pieF9xOFFhWFJIb21sVjFTR2ljQW8wOHRrdE9uOEhoaDJlSVdkZDRka2JoWTFodVJkdkxsMlB6?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
       "id": "FL-dc4de98625fb",
       "date": "2026-12-19",
       "dateISO": "Sat, 19 Dec 2026 00:27:44 GMT",
@@ -470,18 +458,6 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jU2tvV1pQUnpGMUxRR0hDZTRqTEdXUXpCRkFLOXBxWUNVYVByMkRuU2xwMTFWUFg0X3dTc0JqSDFMX0pOR2FVelRkdi1SdjZmdHBnUTRxMk0wQ2lHSmJIeXVHN01hU0p4bHgtV0R2UmhGUHlXNzlB?oc=5",
       "site": "新华网",
       "siteUrl": "https://www.news.cn"
-    },
-    {
-      "id": "FL-9c492127cd0f",
-      "date": "2026-12-14",
-      "dateISO": "Mon, 14 Dec 2026 16:34:00 GMT",
-      "ts": 1797266040000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "甘肃会宁发生5.8级地震 子弟兵第一时间投入抢险救援 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUcUJtTlZYaEpNNXVobnlhcm1ldHlkSnlvaFhrSnhiT2Izbmg3cEpRTFlIZkNqS0JuTXJzUm42WGZadUhMNW5rMURfWHF4My1JNWhublZyWHRQb2xSM3UtU3hvaXJZcktMR3lxeFlGTmRtZ0Utd2xZTXMwaGdBQQ?oc=5",
-      "site": "央视网",
-      "siteUrl": "https://military.cctv.com"
     },
     {
       "id": "FL-509f8d5c0b80",
@@ -543,18 +519,6 @@
       "site": "人民日报",
       "siteUrl": "https://paper.people.com.cn",
       "related": 14
-    },
-    {
-      "id": "FL-8164c55a6835",
-      "date": "2026-12-18",
-      "dateISO": "Fri, 18 Dec 2026 23:46:00 GMT",
-      "ts": 1797637560000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "[国防军事早报]甘肃会宁5.8级地震 救援官兵持续奋战 受灾群众陆续入住安置板房 - CCTV节目官网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90ZHB3Y3k3Qld0MmNySWJYSldWQ3NXSjZETHhXT3o1TXVWa1FPNEk1LXBNYXFKYnZsYkdzRG1Mc2VKemJ4c25mQm12eW14d0JjMzVMcG5ZRUhNU0psU2thRVZhTk4yeTBfeFFURFFYUFppYlVvUVE?oc=5",
-      "site": "CCTV节目官网",
-      "siteUrl": "https://tv.cctv.com"
     },
     {
       "id": "FL-462907de4408",
@@ -701,6 +665,18 @@
       "siteUrl": "https://mobile.bjd.com.cn"
     },
     {
+      "id": "FL-e8a462b090f4",
+      "date": "2026-12-18",
+      "dateISO": "Fri, 18 Dec 2026 07:11:00 GMT",
+      "ts": 1797577860000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "会宁5.8级地震 | 甘肃会宁安置板房迎来首批入住群众 - 每日甘肃网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OMU5NYTlvX3pScC16U25SOE9nVUx3VnZfcXdCUnRUOXo2Tjl6Vl9BbjZmTWxnWm5ZUFBjdG9xbEM2bnNkVXBKR1Bhc0tXMDhTbS1FbkduMlBvWjdmTWNRTXBiVmNHVEJLTTVEMTg4ZGxWclk?oc=5",
+      "site": "每日甘肃网",
+      "siteUrl": "https://gansu.gansudaily.com.cn"
+    },
+    {
       "id": "FL-20723e013731",
       "date": "2026-12-18",
       "dateISO": "Fri, 18 Dec 2026 01:34:00 GMT",
@@ -711,6 +687,30 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BSXVRQXRweWtqUFRBVFpiUnZSYUVzU0FxTlUzcGtqLUZlV0JtanQxOG9tTjlQekU1TnhLem03WXI5WHo3OTQwMG5qMVRsbzZXWjNJV0N4TDUyTF9HMkNB?oc=5",
       "site": "财新",
       "siteUrl": "https://china.caixin.com"
+    },
+    {
+      "id": "FL-6ccb9e582549",
+      "date": "2026-12-18",
+      "dateISO": "Fri, 18 Dec 2026 01:02:00 GMT",
+      "ts": 1797555720000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "风雪逆行守护平安——公安消防坚守会宁地震救灾一线见闻_社会综合 - 中国甘肃网",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JTkJ2VzNKYXBGNENFX1VwTkRPcDZreDB1SHlKU3VkcDV5akxJU2VuMWhWaC1pVmVRTERjN0phXzZGM0pmeHBPaDJFMkUxZVkzSUVoUHV2blBUY2tEVFVZbjlFdmpjTkpXOXc?oc=5",
+      "site": "中国甘肃网",
+      "siteUrl": "http://gansu.gscn.com.cn"
+    },
+    {
+      "id": "FL-74fd26395960",
+      "date": "2026-12-18",
+      "dateISO": "Fri, 18 Dec 2026 00:54:00 GMT",
+      "ts": 1797555240000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "会宁5.8级地震 | 确保受灾群众安全温暖过冬——会宁5.8级地震震后安置见闻 - 每日甘肃网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFazFXWGxOR1JPbHpIRjlPNThsTTczc2JlYnZnNEpaTHYzdVBIVnlhTUxSVm52cE9oOC13RE1nLTFMbzhUZHNWMGZQWFJOdEt4bWN1eTczOFBXYzdHRXFoazRyaTlfNnZCNmpoTWRaTy00eEk?oc=5",
+      "site": "每日甘肃网",
+      "siteUrl": "https://gansu.gansudaily.com.cn"
     },
     {
       "id": "FL-5bc8fefeea47",
