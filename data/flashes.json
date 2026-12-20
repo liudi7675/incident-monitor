@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:34:07.392Z",
+  "updated": "2026-12-20T19:32:08.069Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
@@ -27,6 +27,19 @@
       "siteUrl": "https://www.vaticannews.va"
     },
     {
+      "id": "FL-EV-f283a898090a",
+      "date": "2026-09-02",
+      "dateISO": "Wed, 02 Sep 2026 07:00:00 GMT",
+      "ts": 1788332400000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "西藏吉隆泥石流灾害已致21人遇难541人失联 抢险救援和应急处置有序开展 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qZG8zN2RWbWVYVEpkMWs5LXJpRGdaLTR6ZXBPTVRhZFMtdXBaVUd3MWNqSnRrQzl1SmV5eDNOT3p1WUgtdUkzOEVoV1pNcjZ0SlhUbTN4THBDOVlTNF84QjFlLUpTZ3h4TjhHSkRyTFZoV0JhaWFV?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn",
+      "related": 13
+    },
+    {
       "id": "FL-221aabdbc279",
       "date": "2026-12-15",
       "dateISO": "Tue, 15 Dec 2026 01:18:46 GMT",
@@ -51,6 +64,18 @@
       "siteUrl": "https://www.hmo.gov.cn"
     },
     {
+      "id": "FL-ba0173b735c6",
+      "date": "2026-12-17",
+      "dateISO": "Thu, 17 Dec 2026 22:26:00 GMT",
+      "ts": 1797546360000,
+      "scope": "dom",
+      "type": "weather",
+      "title": "迎新一轮暴雪，湖南将低温雨雪冰冻应急响应提升为二级 - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11VEl5d3dIQ2NLWGRldnhPWmtfa09fRklDbGtBSzRUSTVRSk10ZjlHMDIxZ2s5c3NmR3BKVy03MlJnUm5tZnNpYmROcjFtZ3I2ZFVnZ1hkZ2xOZw?oc=5",
+      "site": "上观新闻",
+      "siteUrl": "https://www.jfdaily.com"
+    },
+    {
       "id": "FL-c7763d60cf34",
       "date": "2026-12-17",
       "dateISO": "Thu, 17 Dec 2026 14:46:49 GMT",
@@ -61,18 +86,6 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWFBaU1NEd3hjY2U0MVVOM0tSeEtUcTBNNFAzVDBTdHNERXcyQUdCYkVSVlZyS2NmN0szelVvdFdLZ2U4UTFYdkE0QldwZ0JuVGZGbTZqRWZiTjV2RDF2S1JLa0o1Q0l5bkpNY2RnTkdtMXhxQ3B0ZFNWVm45dTY5Mkc4a3gzRFB3WGMzeHkzNEVmNXFFcEREN2hB?oc=5",
       "site": "新华网",
       "siteUrl": "https://app.xinhuanet.com"
-    },
-    {
-      "id": "FL-a1f4071f5805",
-      "date": "2026-12-17",
-      "dateISO": "Thu, 17 Dec 2026 12:51:40 GMT",
-      "ts": 1797511900000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "会宁5.8级地震：柳家岔村已搭建120余套活动板房 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SzZEd2d6MElvdkZRMjlnYVEtMGVBdzUwWGdkNDRUenhxTWF3a2pCTDdYMzY0T2VFNEpVRlY5Q1pkNUlzajI2czQ2RThtb3hNRzNaT09HZWdBeW96Zzc4bzIyTjBRbjlYZHhucThFSENLUm5aeXEw?oc=5",
-      "site": "新华网",
-      "siteUrl": "https://www.news.cn"
     },
     {
       "id": "FL-EV-18d9b0620c3d",
@@ -86,6 +99,42 @@
       "site": "新华网",
       "siteUrl": "https://www.news.cn",
       "related": 1
+    },
+    {
+      "id": "FL-20939d5e635b",
+      "date": "2026-11-29",
+      "dateISO": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "ts": 1795939200000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "美国大洛杉矶地区发生5级地震及数十次余震 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RSzNyOXpiei1sUTZieGphSTJLSW5YbXdneVItLWhvNTRKTjBXc0JTR1NfcldzTXpLVlY4cjJUM2ZKX1VUeUVEdGs0V1NDV2s1My12WU1QdXFuc0dlS0kxRDRTXzhJSUNlQ2Uzd2ZEYUloTHN5MmItRHZRNFM1SDQ?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
+    },
+    {
+      "id": "FL-b04f999da007",
+      "date": "2026-12-20",
+      "dateISO": "Sun, 20 Dec 2026 15:54:53 GMT",
+      "ts": 1797782093000,
+      "scope": "intl",
+      "type": "collapse",
+      "title": "刚果（金）在建楼房坍塌事故已致至少28人死亡 - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HV2VpbVBOMm9MczRxdVkzdFhKSTFYeDJjSVBxTzIxUUlGLUlWcXhzMTdiUWVpUU9EZkZlWkVkSWFMQ1lRdXdZSFBEb3ZCa0xmNjdCZ3VUZDhxU0s2WFIxUkR3dlNaLVZK?oc=5",
+      "site": "央广网",
+      "siteUrl": "https://news.cnr.cn"
+    },
+    {
+      "id": "FL-76922236cc48",
+      "date": "2026-12-20",
+      "dateISO": "Sun, 20 Dec 2026 15:45:56 GMT",
+      "ts": 1797781556000,
+      "scope": "dom",
+      "type": "collapse",
+      "title": "支架坍塌上百鸟笼坠地 歌唱比赛突变“寻鸟行动” - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ld3NlNlJfM2hIR3pjTEhvalYzVjlpYm5wMFlLSTB5MUlud3REdWlSNFkzMlREdlZqenU3Rk5WTjhLYWd0eWxtTU9LNXZ0QnAzZnZocXBCc3RKMlRPZUpnd1hhcGZqUjM0aXFKX0UwY3g?oc=5",
+      "site": "联合早报",
+      "siteUrl": "https://www.zaobao.com.sg"
     },
     {
       "id": "FL-b6ac8484ffdf",
@@ -112,18 +161,6 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-ab8774c3040a",
-      "date": "2026-12-20",
-      "dateISO": "Sun, 20 Dec 2026 14:07:47 GMT",
-      "ts": 1797775667000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "会宁5.8级地震：小小的卡片 暖暖的牵挂 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMkFjblJhbVJPcUVFTnpCV2JDV2U5NUVtRm1jZmptZEJ3aDFpUXh6aVdCVFpINFlXcnFab1I1MlBXa0tBMVJLSzh1amREMWNDRnEyazhvLXk0Uk9scjZnWDNlZnp2cktBemF0RnhkMzdGMjlxbzdzc3hkTXFUT0lwM3N2R2FCVTFj?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
       "id": "FL-cca63b4506c4",
       "date": "2026-12-20",
       "dateISO": "Sun, 20 Dec 2026 13:58:07 GMT",
@@ -146,6 +183,18 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QSTZwUW1lLTRWTDB5dUs1ZXZtb3gwMWZHNzFFUVd2eXJHeHdiLXlPa24tcFExTVowZXlXMDVwWnBTRkZuZjdiaEtKdnk1clQ5b2ZsMTk4S0YtOHlORXB4d0o5dWtNb0x2Ukt2TVJELW9WR2pCWEFLamxXLWZVdw?oc=5",
       "site": "新华网",
       "siteUrl": "http://www.xinhuanet.com"
+    },
+    {
+      "id": "FL-2eafa7a3cf9b",
+      "date": "2026-12-20",
+      "dateISO": "Sun, 20 Dec 2026 13:02:00 GMT",
+      "ts": 1797771720000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "2026年厦门市地震灾害医疗救援应急演练举行_新闻频道 - 厦门网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GbzM0VXdTMGotclJBcjR1Y2RQV2wzRXl5cFMyRjJXUjlxVEhaQWNfaUNXMGFQOHZWRnBwSFBtaUlvTFExX01SRGdreVFQT1FwbFZSbFFvZTNZbEluWk5EbHBsOTM?oc=5",
+      "site": "厦门网",
+      "siteUrl": "https://news.xmnn.cn"
     },
     {
       "id": "FL-c8a2b444b01e",
@@ -244,28 +293,16 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-168d50559025",
+      "id": "FL-db7e3a23ab68",
       "date": "2026-12-20",
-      "dateISO": "Sun, 20 Dec 2026 05:11:24 GMT",
-      "ts": 1797743484000,
-      "scope": "dom",
-      "type": "fire",
-      "title": "风雪震区“火焰蓝”的速度与温度——记奋战在会宁5.8级地震救援一线的甘肃消防救援队伍 - 新华网甘肃",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQmdGZXctc2VSdEtZWnZVb2RvY0EtbVUxLWZwMXMxb1dDc1poQUNYSnF5UnRaRmhINGJfb1FPYjJaOEVtanRZRmxLUHdYbXFCTTdCMGZIb0R5Q0lCdk95UDNhS043WHhsR1g3T29yNnFkQzhUTW1iTGZzV0Nwc1pXTFJB?oc=5",
-      "site": "新华网甘肃",
-      "siteUrl": "http://www.gs.xinhuanet.com"
-    },
-    {
-      "id": "FL-b0b8f53afb6f",
-      "date": "2026-12-20",
-      "dateISO": "Sun, 20 Dec 2026 04:26:30 GMT",
-      "ts": 1797740790000,
+      "dateISO": "Sun, 20 Dec 2026 05:53:00 GMT",
+      "ts": 1797745980000,
       "scope": "dom",
       "type": "geo",
-      "title": "会宁5.8级地震 | 安全、取暖、吃饭有保障 受灾群众陆续搬入活动板房 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yaVg2QzBRVlpKSU5KMzc1bGI0aEJfZkN5d2tXd2VjejFMYlVxbENNUlFROVJTdVBJWnUyYVZGOHlxSkpNX0taUEZUVDBhNk1iaTJxZ00tejI3VkNfOFpMcXE5UmtNRnBtaVl1UkxVbEstX0hhUk1KZw?oc=5",
-      "site": "央视网",
-      "siteUrl": "https://news.cctv.com"
+      "title": "会宁5.8级地震｜安全、取暖、吃饭有保障 受灾群众陆续搬入活动板房- 民生 - 中工网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CNm5RR0ZLYzNmdV83NE5nNzRaZVc2dkZWYk42UzFnWDBlM3BHeDlmM2ZpaklhNGVFSk9nblNwMUtHWXFCZ05XeDBPaUsweFB5dUNUN2VTRHBEYms2cTE4?oc=5",
+      "site": "中工网",
+      "siteUrl": "https://www.workercn.cn"
     },
     {
       "id": "FL-34ffbf1e7fc1",
@@ -280,28 +317,16 @@
       "siteUrl": "https://www.cztv.com"
     },
     {
-      "id": "FL-a64ee113e25c",
-      "date": "2026-12-20",
-      "dateISO": "Sun, 20 Dec 2026 02:30:02 GMT",
-      "ts": 1797733802000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "【关注会宁5.8级地震】当好群众健康的守护者——会宁县震后安置点医疗巡诊见闻 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUZCN21pNXJvcnBiLURPMEphTDU3YXpGdTBzZDNDdXNlVWFUUWNLWndrSXFZaE84R3Badi1vWWd0SXZmMnZHS3lYQjlCWXZnc2dCdGltd3dDQVNqS2VvM2lsVTVlTVc0ZEJKOUlKUzJpVzBXRGROOWttaHV3VDZfcUtvREVrWnNUcE53bQ?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
       "id": "FL-68c5161c476d",
       "date": "2026-12-20",
-      "dateISO": "Sun, 20 Dec 2026 02:22:01 GMT",
-      "ts": 1797733321000,
+      "dateISO": "Sun, 20 Dec 2026 02:22:00 GMT",
+      "ts": 1797733320000,
       "scope": "dom",
       "type": "geo",
       "title": "南桑威奇群岛发生5.8级地震 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01bEVuNVdieVQ1SmJTYXJFWlFWcG5YR0pUM00xVUk5VUpfTmxPdnFFVl9pNG5tRDZRU2hDTld3NjA2d2ltenJiTUFYVWM1a3prcHJzaC1VdTFOYXN3Q0E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtWFZzYmE3UDM5S1h3TnVPQ0pEWlNDZ0t4Q1hueDRkMmY3cndLOEFkWGdIMU5DdVUtTzBlR3JzZFpRUTczVHoxc2FpWXZzREJTemw5blhmWkZOZmtxeGlpRUNuX1V4SXltZFN3VXBmTzFOQQ?oc=5",
       "site": "京报网",
-      "siteUrl": "https://news.bjd.com.cn"
+      "siteUrl": "https://xinwen.bjd.com.cn"
     },
     {
       "id": "FL-65eed0ed49df",
@@ -508,18 +533,6 @@
       "siteUrl": "https://military.cctv.com"
     },
     {
-      "id": "FL-509f8d5c0b80",
-      "date": "2026-12-14",
-      "dateISO": "Mon, 14 Dec 2026 13:58:00 GMT",
-      "ts": 1797256680000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "1.3万件中央救灾物资运抵甘肃、宁夏地震灾区 - 中华人民共和国应急管理部",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Xek1WbW5qSlR2cjZsX2xMdkNyNm16QTZwOGM4Zm1CUnBSZGVyeWdocVk1ckJ3WTdsYVpYQ3ZZWDVvN3JjZzJZTXFteVNxcmV4R000Ty1la3BwQm81cnRoS2h5STI3WG1ZUzFBTXNYcmpzU28?oc=5",
-      "site": "中华人民共和国应急管理部",
-      "siteUrl": "https://www.mem.gov.cn"
-    },
-    {
       "id": "FL-58885aa2cbd6",
       "date": "2026-12-14",
       "dateISO": "Mon, 14 Dec 2026 06:08:26 GMT",
@@ -542,19 +555,6 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02Znp5Ykt4c3NET1Vzb2pST1NGYldtTzlQZDZvNWpXdlVFQ3FwVkl2X0VEOVdjN1hRTzY5d3pQUkdMNVVvWlVBS3NWT0ZpZkctRmJtQkxLOExOY1VLT0ZGSWdnd0dfYVk1S280?oc=5",
       "site": "联合早报",
       "siteUrl": "https://www.zaobao.com.sg"
-    },
-    {
-      "id": "FL-EV-f283a898090a",
-      "date": "2026-09-07",
-      "dateISO": "Mon, 07 Sep 2026 07:00:00 GMT",
-      "ts": 1788764400000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "吉隆县泥石流灾害应急救援指挥部举行中外媒体见面会 - 人民日报",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVi1IZmJMTUdVZFAwTFp1OHJqQWRmWmNxdl9Wb2ZjZ1NfQ0RpM2FyQ1FkQmwxSU8yZEJBX1l6WmhKZXQ1YVFNMURfTE9jRTBEdnQxX2lqMkNycUJ6bE1fTG5rUmlLc2d3d0VWMzQzMmJ6ZkgwLXNUbW1QNUJqVGFMYg?oc=5",
-      "site": "人民日报",
-      "siteUrl": "https://paper.people.com.cn",
-      "related": 17
     },
     {
       "id": "FL-462907de4408",
