@@ -1,18 +1,90 @@
 {
-  "updated": "2026-12-23T14:46:27.765Z",
+  "updated": "2026-12-23T20:28:12.238Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
-      "id": "FL-723243f01d3f",
+      "id": "FL-c885b020bed2",
       "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 14:22:00 GMT",
-      "ts": 1798035720000,
+      "dateISO": "Wed, 23 Dec 2026 19:34:46 GMT",
+      "ts": 1798054486000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "秘鲁泥石流已致31人死亡，强降雨阻碍救援 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaRmkwUW5kTnpJS0dUcU9Cb1poZk1tSWtHb2IwaUlwbEdKWU5XVHdxX0s4eENrZ3I2Y25wR01FQUtHWTRoTFpudnloQloxakVIUS14TEhJeFdkeERKUDlPSTltNVNBbHFFM3hRbE0tR0d5aHM?oc=5",
+      "site": "新浪网",
+      "siteUrl": "https://k.sina.com.cn"
+    },
+    {
+      "id": "FL-8f31e1e3d1a7",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 15:39:47 GMT",
+      "ts": 1798040387000,
       "scope": "dom",
       "type": "geo",
-      "title": "王維洛：甘肅地震再揭農村危房全面清零真相 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xeDFOR2NQa2lxYXNNQVliVGgxVU4yQkFHY3REZGljZWdlaV9CRHNvdG5FV19QMDI2U2hndGktbTR2SXp2QmdTVjFrdWVBMEJlU2hzWHYwMXNmelktcEV3Tm530gFnQVVfeXFMUGdxV2IzT0Z1S0tTR1AtbDhTbS0wRGNkMFRUZVVrUENUMzFZc2M2Y09TYXdZb281SENRVERIYkNfeVhKUzBwek9SZ1N3dHdVNUJoYllKSXEwaWhPVEFXeFdLUjIwYmVFaw?oc=5",
-      "site": "大紀元",
-      "siteUrl": "https://www.epochtimes.com"
+      "title": "甘肃会宁5.8级地震10日扫描：温暖与信心同在 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JMmYyWE96a1RydnJnVy1hRF9TeEFDUnB4WDhWS09KOVVMMEdqRnZ5Q3V3NVlFOHRMUzYxMWVQVU1nSTlFTkVGTGd2ZGZHLS1nSU5YUlZULUg1WUFxQWxjd2czRW55QTlCVE0zZWRWRmtQWDhyLUdR?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
+    },
+    {
+      "id": "FL-afaf3ffe47e3",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 15:15:09 GMT",
+      "ts": 1798038909000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "会宁地震灾区：聚力谋恢复 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbW11Qkdrc3NZTUtaSFRCSkwzc1hFTkFSTGI5Y2diUkVtaDNrTHBKUHhhX0hOR1MzYzlxaFdVUEM0S0xMV2htNjdGeFU3cGlzQktjSlZXal9RQXYyMnpjRE5TTHdhQ1JvbEp6eW1fX0d4WlQtLVJUOTdCWV9IT3Q5Yy1jNGtxQQ?oc=5",
+      "site": "新华网",
+      "siteUrl": "http://www.xinhuanet.com"
+    },
+    {
+      "id": "FL-543dccd2ea91",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 15:08:07 GMT",
+      "ts": 1798038487000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "会宁地震灾区：聚力谋恢复 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeVEzbmYxaE9lYTlQSEMxTGR1N1ZrT0pvdzVjR0h0a0tfZ0ZmT2Q3VFlqekFXbFNGanpFcTE5RE1qS25FbVBhNDZuZmdZMzRJSzJIMGJjbl82SHNLZFlJb29OTzljRzFqTjdkUHc3Zkw2Vkc0amlMT2NuOXYxa1NBWC1aNlhkb09h?oc=5",
+      "site": "搜狐网",
+      "siteUrl": "https://m.sohu.com"
+    },
+    {
+      "id": "FL-fe6516847081",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 15:03:00 GMT",
+      "ts": 1798038180000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "山西运城新绛县一厂区发生爆炸，救援力量赴现场处置 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RVDFTTkxwZHd0c2hKdzdSYUltc2lLX1pNbG42OGJmdWQxbHgxbkFjUjFMdTdxNzVxUFV4bmNSdWw3c1JzNTg5YWw4NlV5bmo3Y2NFRlFIaFd0ci1oZXJWVWVtSlhMM2c5ZHZkN3hoMkRaZw?oc=5",
+      "site": "京报网",
+      "siteUrl": "https://xinwen.bjd.com.cn"
+    },
+    {
+      "id": "FL-fedafd006ffe",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 14:31:12 GMT",
+      "ts": 1798036272000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "秘鲁泥石流冲击公路死亡人数升至34人 - news.qq.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3WHpDeDZmU1JIVHNrd0lpNjNLcHFVQTJGNzJjUnN4TVVmUUxuZzhRNkwxUVJhLVd0NWJDX0ZxbjhwZjk1aWJOU3JCWmdONmtXbDM3dTBR?oc=5",
+      "site": "news.qq.com",
+      "siteUrl": "https://news.qq.com"
+    },
+    {
+      "id": "FL-2fba14a35169",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 14:28:00 GMT",
+      "ts": 1798036080000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "[视频]秘鲁一公路遭泥石流冲击 伤亡严重 - CCTV节目官网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41M3IxdDQ2enNkZ3c3LUhUdnJmSXhucnJOZVdVSEcxYmhoS25FNWp3RFVDTDRFM1VOZFVycEVVNExwaGNnMG8zZkFXamJYM1ZKMmdPcktQSy1JVWVreVpiMG1tMFNhMnVjV3hPS2dwVDh0RFlzWnc?oc=5",
+      "site": "CCTV节目官网",
+      "siteUrl": "https://tv.cctv.com"
     },
     {
       "id": "FL-dee79a112d7d",
@@ -25,18 +97,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sRTh3OEQyZWpua0FMYS1sQjEwYjloaEZhSUMwTmxNTFNfV0t3WmcwOUdJN0VYaWp4eEZGRFFmVEM0WGRNaENsQk81LWF0d0Zoc1JpZk52dl9QY2dPcTdtUXF6X25iQXN1THJZdHZOdmlYYlU?oc=5",
       "site": "甘肃日报",
       "siteUrl": "https://gansu.gansudaily.com.cn"
-    },
-    {
-      "id": "FL-5281e897d03b",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 12:51:00 GMT",
-      "ts": 1798030260000,
-      "scope": "dom",
-      "type": "fire",
-      "title": "【甘快看·会宁5.8级地震| 烟火回归希望升腾】热乎乎的饭菜暖人心_社会综合 - 中国甘肃网",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xSklYMU9xVVV3QW42VG1zSUhma1NpMmEzNkltbDc1V0RKa1hmUG5iUWlNZjV4UXBMMDlFbFh6M3RFXzBqYXdyeFNRR01UU0prRWFCTTFwSERXS0hyS1IyZTM4RzVZdXlyMmJF?oc=5",
-      "site": "中国甘肃网",
-      "siteUrl": "https://gansu.gscn.com.cn"
     },
     {
       "id": "FL-342fc33a3fc8",
@@ -63,16 +123,16 @@
       "siteUrl": "https://gansu.gscn.com.cn"
     },
     {
-      "id": "FL-e40290a8a04f",
+      "id": "FL-1b76e7d9fde7",
       "date": "2026-12-23",
       "dateISO": "Wed, 23 Dec 2026 12:41:27 GMT",
       "ts": 1798029687000,
       "scope": "dom",
       "type": "geo",
-      "title": "西藏巴青地震受灾牧民参展地方农畜产品展销会 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSmZDbUNWU2F4SF9lOHpMTVVhbEozT0hicWpmUlNsUjlEd2FHRWlBOEhpaE5aWS1fWmlqUkt2QzBYZTBSYVc3R2ZsRS1XdE5QbnZiWVVlOWtOLUxBajl6Yk1iUy1OVzZScThwUVB0bkFPS3NJUFZ5MHBXMTc3dlZBeW1ZUFdNeFBj?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
+      "title": "西藏巴青地震受灾牧民参展地方农畜产品展销会 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VeE9tVVY2MEJCTXVwVlJ2R1ZGeWxHLTZmUmlUWFFYcWR3emkxcVMxZzludGZtVTFhV3R1OGlGelFfQUI2OXV6MFYzUTE3X19CWWhCVGs3RmIxMEpQZ1RmY19qUDg4NnB0?oc=5",
+      "site": "中国新闻网",
+      "siteUrl": "https://www.chinanews.com.cn"
     },
     {
       "id": "FL-a33fd245a26d",
@@ -107,6 +167,30 @@
       "type": "fire",
       "title": "【会宁5.8级地震 | 烟火回归 希望升腾】羊圈前的40米路通了 - 搜狐网",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM3VGRy1Xelp4aHQwZ0lxcXd5a2NHLUxxY1pKcVVpN05QTWFIaGVNLVRqSHVjeWZ4eGRJdEF4MkpVQUU4aXdmM1BDRlE3LWdMNHB1UVJ3ckdLSHJCeWpkM2NRaUtJWnBFWXQ4UWhrYlg5U0NCVEszWEh4RHdlNDU1VHAyR09ROWdCMjM1cA?oc=5",
+      "site": "搜狐网",
+      "siteUrl": "https://m.sohu.com"
+    },
+    {
+      "id": "FL-8360981f2642",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 08:18:01 GMT",
+      "ts": 1798013881000,
+      "scope": "dom",
+      "type": "fire",
+      "title": "【会宁5.8级地震 | 烟火回归 希望升腾】热乎乎的饭菜暖人心 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZjFzMVRrUHZyTGkxZ0RwdXNDeFhXVHdwdDN1bk56S0ktWmpwYnlqTmV2bXBVTHZ3NENZUGlSNVd5ZVhBVG42Z2o1NFlheWZUbnh3UEh1bEVXRWcwLVRlMlRLN1lkak9sV1lzU2Z2cXpaaW5qN0ZlWjF6eXVEQ09WeWdtWHE1YUs4N0dnYg?oc=5",
+      "site": "搜狐网",
+      "siteUrl": "https://m.sohu.com"
+    },
+    {
+      "id": "FL-b6618beff2e0",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 08:16:03 GMT",
+      "ts": 1798013763000,
+      "scope": "dom",
+      "type": "fire",
+      "title": "【会宁5.8级地震 | 烟火回归 希望升腾】一碗热饺暖冬至 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPczVYdDFGTjlDRmN6aFpiX1ZWUXVMaHotWk1tdTJZWHBBM0U5MnA1TjB3bGFCaEpyZkZMUFNpMEd4OWdJb05uNzliNlVaNkVXcDBkcXRiZmZST1d6TU84XzNrblZFS1FCb1BrWWlodjUyMnZJYlVhZl9NSnV5bnFjaExTRVlnX0JGZmFmag?oc=5",
       "site": "搜狐网",
       "siteUrl": "https://m.sohu.com"
     },
@@ -219,42 +303,6 @@
       "siteUrl": "https://news.bjd.com.cn"
     },
     {
-      "id": "FL-fde41b4904c1",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 06:29:00 GMT",
-      "ts": 1798007340000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "鍾原：甘肅地震八天後政治局常委開會洩真相 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93UWdrd3pQQnA3ekx0ckk3R1RGUTVoRDFPWFVlNXd0cWhleE1UaTZLQm5pSDB0amhaUkZCQlJuR2NocjhIdFYyWm1QdndaZkFlcFZCdlFic3ZqRDg3alVjeUV30gFnQVVfeXFMTWJ2SE5Lb2xYbTZzU2llal9raWNFNmZjalV2VGZkd2EweXZscFBHNEY0TEFwTW9YZEdkblQ1UDlxTGJLY1g2Yk5fYzlnUm1wc2FXODZiMmhUdmxuWXZ2bTNuWTJTQWtQOA?oc=5",
-      "site": "大紀元",
-      "siteUrl": "https://www.epochtimes.com"
-    },
-    {
-      "id": "FL-8e23062ca610",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 05:57:57 GMT",
-      "ts": 1798005477000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "祕魯南部發生山體滑坡 至少23人死亡 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aTUlfdU1uYmdFZ0FKWGhORklXZm1mQTFKejB4c2F0QWJhbEZuRlJoX2FRcTFRYUxzVlhQVEJLMEpVNWRGWEFsMW01U3dSR1E5a0EzVTlfNjdXdnQ3WV85OFdn0gFnQVVfeXFMTlBITFJmeC15eDRPWVpQOFJ6alNLWXNIel9Oc3FZNUVFUXdGZWJvb21SeHkwRmhFbEZ5bE1WaG1XcDRtRDhRZ0xwVk43amQ2Wm9rN2hlUzVDQ0sxLU5BTVQwaW5JQ3JzUQ?oc=5",
-      "site": "大紀元",
-      "siteUrl": "https://www.epochtimes.com"
-    },
-    {
-      "id": "FL-71308778f904",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 05:52:31 GMT",
-      "ts": 1798005151000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "甘肃会宁地震灾区 牛羊有了新去处 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYjZxUlg4NGUtNnk0Ym10RnhYcEMyTG03ZGxVa3kxU1Axd2hJbGVTdXpxaWZoS2tFRzgzRUdlQ1JxS1ItcG5Ndk9MQS1wRk5jdFpGOHlYS00xT1k5MmFsdEczMU04SFRUWFlET00xbXFyWXpDZjRDNlQtc2FhU1QxWE8zaENvcnNu?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
       "id": "FL-bf2ccef18bc1",
       "date": "2026-12-23",
       "dateISO": "Wed, 23 Dec 2026 04:16:23 GMT",
@@ -279,16 +327,16 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-91acc2f36545",
+      "id": "FL-cbdb757bbe7e",
       "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 03:25:23 GMT",
-      "ts": 1797996323000,
+      "dateISO": "Wed, 23 Dec 2026 03:17:46 GMT",
+      "ts": 1797995866000,
       "scope": "dom",
       "type": "geo",
-      "title": "郑栅洁与民企座谈：只要信心不滑坡 办法总比困难多 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1saDZ0X3lVaGVBVEc4RWYyMDh4MFNyN1FLY01tdlZhR21mLWdkLWNLTGVvbkNVLTBHakZkT1hvRFgtbDk4TUxybXpqS1NiWmZBUDZReWd5V3ZpdUNVeGdIQ25EMU92WDRaX09z?oc=5",
-      "site": "联合早报",
-      "siteUrl": "https://www.zaobao.com.sg"
+      "title": "社会民生 | 南平光泽：成功举办“健康使命—2026”泥石流灾害紧急医学救援实战演练 - 大武夷新闻网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vQlc3b3NWb2ZoVFVUbGhjMEdIYUlFVlZGcXBUanJqTVdJdThaTHNHZTNqdmJNZ2dBckNMQ0RRNVBRcDZ6bkQwOWlydGNPRjd3dEQyNmRoT1pUNTBuVzZ4WTRVMkVMUGIzSm5lQWQxVnM?oc=5",
+      "site": "大武夷新闻网",
+      "siteUrl": "https://www.greatwuyi.com"
     },
     {
       "id": "FL-dbbebbec8c1f",
@@ -327,18 +375,6 @@
       "siteUrl": "http://www.dangjian.cn"
     },
     {
-      "id": "FL-552d8f4622dc",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 01:52:29 GMT",
-      "ts": 1797990749000,
-      "scope": "dom",
-      "type": "other",
-      "title": "一碗冬至热饺 温暖震区安置点 - 光明网",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtLUVadE9RM1BWNHdBUmNtZlFZRF9vbE5HcXRvMWVMWDI5ZE14eUZkQnpDSkdKaThqSkhZWjZ4N1c3d3VyWlJzeks5SlIzSjB2X1RTcEluai05TUx2SmU4eGNVNFR4QQ?oc=5",
-      "site": "光明网",
-      "siteUrl": "https://politics.gmw.cn"
-    },
-    {
       "id": "FL-6425494927ea",
       "date": "2026-12-23",
       "dateISO": "Wed, 23 Dec 2026 01:44:56 GMT",
@@ -349,18 +385,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxbEJXeGhxVENhcW82NW5sdXpKTU1SWTB0VEszb08yS3Y1NWR1SEhjM1hYa3AxX09vM3ZDZGtiOHhORDY0VGJNSENsd1d5YUtmYzlsM1NLZzZSX1RwNEpCREVobTcxWk4xQ0NvV0ZydEprVHcza05TYW93VHY4SkE?oc=5",
       "site": "人民日报",
       "siteUrl": "http://paper.people.com.cn"
-    },
-    {
-      "id": "FL-9aa55719537e",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 01:42:49 GMT",
-      "ts": 1797990169000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "暖心过冬至 甘肃会宁地震受灾群众吃上热饺子 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50SEljcUotYjQ4dG90MVFSU2tsQ1psM28wVW52dGdjNlY1SVJBUlFtWFJtc044b1NQUk9wTWhVR0JTME82dExuOGxoOFRUcFExc2VpOVRwdUpTTk41Q0RSZVh0UjlDc1FHNWNrdFY5Y1dxUnB4dVN3RQ?oc=5",
-      "site": "央视网",
-      "siteUrl": "https://news.cctv.com"
     },
     {
       "id": "FL-584ebf89152d",
@@ -394,9 +418,9 @@
       "scope": "dom",
       "type": "geo",
       "title": "【星报】甘肃会宁5.8级地震已致61人遇难 多方力量冒雪救援 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxdjBIYjVVd1p1dTg5NU1KTWV2QmR0SzRFYXdES09FMlB4NlBJcFhrZFUzWFBHYWZVSjh5bVFFb1Z5R2k5c2pEUGlva2dNNWUtWGRRMUs0aHQxOE9peTFaWnlHaEVQU3REQTJZ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nUGV4WTROQkt3b1k1M0x4RUc5aElqdllSX0R6VDk1TEJKVGhTMDZyUC1yUlZ0TFR4V0E2MnE3X05NTWFwTTNweUFtX0RjSVBLS181NHRVX0NUUktBQktfUW01aXVoREpLQTdhSg?oc=5",
       "site": "中国新闻网",
-      "siteUrl": "http://www.gs.chinanews.com.cn"
+      "siteUrl": "https://www.gs.chinanews.com.cn"
     },
     {
       "id": "FL-16217bcd8d20",
@@ -411,38 +435,14 @@
       "siteUrl": "https://gansu.gansudaily.com.cn"
     },
     {
-      "id": "FL-1d38207d0268",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 00:17:19 GMT",
-      "ts": 1797985039000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "广西玉林市陆川县发生2.8级地震 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSHN0OGd2VG13M1RvLVcwQ0JsOUVCT2o0WHVFT2VSTHhPcG14ZnVnQTlXaFVBUEVkNHRZdU8xeS1SUkVxUjg5d3Rrd25aLVFTTTNLaDg2RldKTE5VNFozc19mNllSWDhhdTNRNVZrU3EzQWtTVGxwamxueUNZZG10eTBSRGRVTU0t?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
-      "id": "FL-51c00870be40",
-      "date": "2026-12-22",
-      "dateISO": "Tue, 22 Dec 2026 22:51:03 GMT",
-      "ts": 1797979863000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "冰岛发生5.2级地震，震源深度10千米 - Jiemian.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13RTdaQmFXQUdLMDlvaXk1aDU1dVcxSGJKTWVNa2xHdGhFU0VjTFRKTlljMGlPZjQwbWRaZGRQSU8zWEdmWFhXeFctaTc4NDNRWURacWlubmc?oc=5",
-      "site": "Jiemian.com",
-      "siteUrl": "https://www.jiemian.com"
-    },
-    {
-      "id": "FL-ebc870264331",
+      "id": "FL-9ed0d0990a75",
       "date": "2026-12-22",
       "dateISO": "Tue, 22 Dec 2026 22:43:00 GMT",
       "ts": 1797979380000,
       "scope": "intl",
-      "type": "geo",
-      "title": "秘鲁普诺大区发生泥石流灾害 已致23人死亡 - 新蓝网",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hdnMtTWtOUUE2TGVEOEtxdVUtNWVmaEg5QW1XQkFRMy01QjIzZUI2Z1NJLS1aYlpTaWdFU01OSVJabVZZSmoweWR4UlB5a0k?oc=5",
+      "type": "fire",
+      "title": "冰岛巴达本加火山区域发生5.4级地震 - 新蓝网",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92blZUS2otbnNXWXh5TVAwdGZSRDdna3JMdjJxUVhLWm4tcnJMajRadkZXOGxjelVuUnJFXzRRcXZCbVg4LWE4YVpycy1maTA?oc=5",
       "site": "新蓝网",
       "siteUrl": "https://www.cztv.com"
     },
@@ -664,18 +664,6 @@
       "siteUrl": "https://www.chinanews.com.cn"
     },
     {
-      "id": "FL-3d96372b72b0",
-      "date": "2026-12-21",
-      "dateISO": "Mon, 21 Dec 2026 05:10:41 GMT",
-      "ts": 1797829841000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "省委常委会召开会议认真学习贯彻习近平总书记对甘肃白银市会宁县5.8级地震作出的重要指示精神研究做好我省安全生产和防灾减灾救灾工作部署防范应对低温冰冻灾害黄坤明主持会议_中共广东省委组织部 - 广东组织工作",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ab3Y0SUdGN0FYejlQRzRWWkxjbXF0SmRBaHhJUzFOd1dGTXhxcDNWMF9jWHZQOHNNbnNZUjVON1ZLRFNwTldVbDlEUlhyOEdnd3Q1QXJKd1M3T09qOXk2LXl0aThBWnl5?oc=5",
-      "site": "广东组织工作",
-      "siteUrl": "https://www.gdzz.gov.cn"
-    },
-    {
       "id": "FL-7d9cbcb1a638",
       "date": "2026-12-21",
       "dateISO": "Mon, 21 Dec 2026 03:32:00 GMT",
@@ -723,6 +711,18 @@
       "site": "人民日报",
       "siteUrl": "https://paper.people.com.cn",
       "related": 21
+    },
+    {
+      "id": "FL-baccd7f55955",
+      "date": "2026-12-18",
+      "dateISO": "Fri, 18 Dec 2026 08:10:14 GMT",
+      "ts": 1797581414000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "秘鲁山体滑坡遇难人数升至19人 - 北京日报",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUWlpbERXYjJkZTdhZVRSTjByTDd5M1dQSkpqUE96Tm1NaF9YM0wzcjlyV1A1RkpmMkZYb2tfaG9zQXFzNEVkM19LRVRvWVdwQTFsSnZwWFNyU0czWl9JMWhlMWJ6NXUyUTducWpKNldIMXl4VFlDVGtKMWlKQ2RsYw?oc=5",
+      "site": "北京日报",
+      "siteUrl": "https://mobile.bjd.com.cn"
     }
   ]
 }
