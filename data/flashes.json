@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:32:29.618Z",
+  "updated": "2026-12-25T20:03:20.002Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
@@ -123,6 +123,18 @@
       "siteUrl": "http://paper.people.com.cn"
     },
     {
+      "id": "FL-1cf34d84040b",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 00:36:00 GMT",
+      "ts": 1797986160000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "关注会宁5.8级地震｜生活，会越来越好——会宁5.8级地震震区集中安置点见闻 - 甘肃日报",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PTWpxR0ZCZVZzNjRJeFZqUDNJUU5tRFAwYjIxRU9MYnB0dGtYMjVFREZheTcwajJaanp1Q0JzVWJoUjk2LURjakR2eWFpdXFMWTdHckFESG5nVTFqczhfZjdlNklfQUhJTzV1Mi1hamprVHc?oc=5",
+      "site": "甘肃日报",
+      "siteUrl": "https://gansu.gansudaily.com.cn"
+    },
+    {
       "id": "FL-EV-f283a898090a",
       "date": "2026-09-02",
       "dateISO": "Wed, 02 Sep 2026 07:00:00 GMT",
@@ -133,7 +145,7 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qZG8zN2RWbWVYVEpkMWs5LXJpRGdaLTR6ZXBPTVRhZFMtdXBaVUd3MWNqSnRrQzl1SmV5eDNOT3p1WUgtdUkzOEVoV1pNcjZ0SlhUbTN4THBDOVlTNF84QjFlLUpTZ3h4TjhHSkRyTFZoV0JhaWFV?oc=5",
       "site": "新华网",
       "siteUrl": "https://www.news.cn",
-      "related": 14
+      "related": 13
     },
     {
       "id": "FL-0b6208c53b95",
@@ -304,6 +316,18 @@
       "siteUrl": "http://news.fjsen.com"
     },
     {
+      "id": "FL-2edeee203db9",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 00:33:00 GMT",
+      "ts": 1798072380000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "关注会宁5.8级地震 | 这里又有了家的样子 - 甘肃日报",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iQ3M1RTB5SWRKQ2tXOTJGcU9xSEZEVWpCN2VBaUZrczY2QzJwMktSRHNmQV9KUlJHNHhoa01WREJQS3U5U0FjTndvelducm8wWFBvajFFckxTX2VrWHFrX18xMHhtSjJ6S3JxUFN0OWdmelk?oc=5",
+      "site": "甘肃日报",
+      "siteUrl": "https://gansu.gansudaily.com.cn"
+    },
+    {
       "id": "FL-EV-18d9b0620c3d",
       "date": "2026-09-10",
       "dateISO": "Thu, 10 Sep 2026 07:00:00 GMT",
@@ -353,16 +377,52 @@
       "siteUrl": "https://www.bbc.com"
     },
     {
-      "id": "FL-e26f0824082c",
+      "id": "FL-a76e10e24467",
       "date": "2026-12-25",
-      "dateISO": "Fri, 25 Dec 2026 14:20:31 GMT",
-      "ts": 1798208431000,
+      "dateISO": "Fri, 25 Dec 2026 16:32:33 GMT",
+      "ts": 1798216353000,
       "scope": "dom",
-      "type": "weather",
-      "title": "受寒潮大风影响 上海洋山港海域7条客运航线暂停运营 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UU29xa0RTZVNEMHVSRDdxd3E4bk5WdWw5SEgxTkdhSTVEM3JTUWJKRER6UXJtRTltSjl1U3o3X00ySjNhUmZiR3Z2N0FmZU5RV1NBUzF6X0JrX3pWd1RRM0dHSmE0RGQz?oc=5",
-      "site": "中国新闻网",
-      "siteUrl": "https://www.chinanews.com.cn"
+      "type": "collapse",
+      "title": "山东费县大货车经过桥面发生坍塌 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtSHVZbVBoMXV1RzRlbU5Zem1lM2xqSUZLVGdGVEZKZkJmRklQWDZIQ1Y5NThMUEF0ZmtjX0VNQ3M4N0pqZ1lCVC1RdTl6RGE4MlBkb2Z0ZlJnaTRqNloyOEVNWWU1YU1QYTNwMGRlaTEyemc?oc=5",
+      "site": "新浪网",
+      "siteUrl": "https://k.sina.com.cn"
+    },
+    {
+      "id": "FL-f23016cd3b27",
+      "date": "2026-12-25",
+      "dateISO": "Fri, 25 Dec 2026 15:24:00 GMT",
+      "ts": 1798212240000,
+      "scope": "dom",
+      "type": "collapse",
+      "title": "“保壳信仰”坍塌：荣盛、财信锁定退市，昔日一哥绿地能否守住1元？ - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQemVHSDBCZjJsSG54dVNpY2Q2NlpKa1JpdnMtMVhGcDFtVW1kR3FDdXRMTFJCQVNkelp0VDJhSVp2OU5BUFFRRHFXUHVqMXZGY2JZUXQ2NHVjeUdDRm02Q0tsVXo5SmxxN3J6X3JmdTllRVNZMG8wbTRvVDhXZFV0TUZTZE1fUE1TWkZ6XzJ5QVRqcS15VFE?oc=5",
+      "site": "新浪网",
+      "siteUrl": "https://k.sina.com.cn"
+    },
+    {
+      "id": "FL-83fd1dfbeafa",
+      "date": "2026-12-25",
+      "dateISO": "Fri, 25 Dec 2026 14:56:10 GMT",
+      "ts": 1798210570000,
+      "scope": "dom",
+      "type": "other",
+      "title": "四川绵竹一临街施工现场脚手架倒塌电动车被砸 街道办：属意外，无人员伤亡 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01ZXFCYXpIMDdJelU5RUN5TklXcnZlZTBEWnhlTFd3QmJ6cFpRbk41ajVGTFJ1WTYteFJjTXNZY2RfYjBQNnFqMHJDdXU1TjJmNVdNWG1LT1NhQlRFdVl5Z3NKUkVhTXplVWx4ZVpqVmhZUQ?oc=5",
+      "site": "新浪网",
+      "siteUrl": "https://k.sina.com.cn"
+    },
+    {
+      "id": "FL-a9b7ab4af96f",
+      "date": "2026-12-25",
+      "dateISO": "Fri, 25 Dec 2026 13:53:40 GMT",
+      "ts": 1798206820000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "【视频】甘肃会宁地震纵横车主千里救援 - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsOTc1QmN1clhNelRnSDZfM2xOVkpGYlRESHBYT2ZiYUNfSDBpTGpNQVlSQUJyQ3VTQXdWUUVBaHVSMk9YdHdxNWphU2ljb0RDaUVuZzJrVV9Ud0k?oc=5",
+      "site": "汽车之家",
+      "siteUrl": "https://chejiahao.autohome.com.cn"
     },
     {
       "id": "FL-06e23273ad41",
@@ -389,18 +449,6 @@
       "siteUrl": "https://gansu.gscn.com.cn"
     },
     {
-      "id": "FL-4c03acfcac0b",
-      "date": "2026-12-25",
-      "dateISO": "Fri, 25 Dec 2026 11:11:34 GMT",
-      "ts": 1798197094000,
-      "scope": "dom",
-      "type": "collapse",
-      "title": "杜现替真凶背黑锅多年 隐瞒之事真相崩塌 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sSDAtRE5kTWNDcFZDNHV0Q1hUZTl0SGZlY0lRV0ZZd0t3eFUzVmhtN0U1ODBuNlgzaWRqZE5rYTRFVlFQdzdaSklWdXV0cWxaZS01WXlkSnV6N2pJYjd0QnAtcnRSdzdNX3VjU3BNMUJuQWc?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://k.sina.com.cn"
-    },
-    {
       "id": "FL-b1a0d6c05c8e",
       "date": "2026-12-25",
       "dateISO": "Fri, 25 Dec 2026 10:13:11 GMT",
@@ -411,18 +459,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZOS0xc1lXbXRrcGM0TU1yYkFLbmpSYWU3MTRmZlpfTTJBeUpTT2RNY1BJdWpzX2p5blQzVzhLTXp3ZHA5WnczcXVnUWs5MXZ4TldXdmhxRTBHbkRicndMN0xCZUxHQWc?oc=5",
       "site": "NHKニュース",
       "siteUrl": "https://www3.nhk.or.jp"
-    },
-    {
-      "id": "FL-e59866c0aa99",
-      "date": "2026-12-25",
-      "dateISO": "Fri, 25 Dec 2026 10:00:00 GMT",
-      "ts": 1798192800000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "兰州公安严厉打击编造传播涉地震网络谣言，3起典型案例公布 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RdHl5Q3YzWFdSdUI2eVBYNUVYU3VJYzNTOXhUaW1mWTlpMlZTSHZnb1gzV3FCUXcxUHBTem1pV1lUQ0MwRk4zeDVocU0?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://feng.ifeng.com"
     },
     {
       "id": "FL-3c304a29646b",
@@ -445,30 +481,6 @@
       "type": "fire",
       "title": "【会宁5.8级地震 | 烟火回归 希望升腾】“在这里，很安心”——会宁县人民医院分类施策救治地震伤员 - 搜狐网",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRXVsY3dFZWZoVUVmRkw4TnF2NmdiQ0pfOUpJRGZscjJXdEdYczgzWlBkTlppNktEVzYtYzJfUW1NVm1PNjlZZHFOaEh6SlZsLWdNV0dVaGZfWjdsZmg5VlJjUWNZYUVkYUtrQURfbkdJNGtCdm5xT0wxTFBwMHZTd1BaOElJSEdITXpxUA?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
-      "id": "FL-c8e4daf225d9",
-      "date": "2026-12-25",
-      "dateISO": "Fri, 25 Dec 2026 09:02:02 GMT",
-      "ts": 1798189322000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "会宁5.8级地震 | 解决群众难心事 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLVY3ZWQ5ZHFHQTI2NXpRS2tXa2ZYUmk4NXA0Y3RFRXd0UW1jQVFJcGJxU1EwcnZRWDBPQUliVUFWOXJLeFozdWlDTFJCcEV3Q0t1T1BPSnJrS3JEQjJ2TE1mblVzQ0ZFcHBxY1VaOTkxeGlaV3FPYmVjRHFGNWlldzJUbnAyVFQzb3NXWg?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
-      "id": "FL-1a4209304f48",
-      "date": "2026-12-25",
-      "dateISO": "Fri, 25 Dec 2026 09:02:02 GMT",
-      "ts": 1798189322000,
-      "scope": "dom",
-      "type": "fire",
-      "title": "【会宁5.8级地震 | 烟火回归 希望升腾】“公用板房”用来干什么——从公用板房看震区集中安置点精细化管理服务 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTjNpQm5ZMWJKaEVDd3FlQWZiTWNLUEF0emJqaWxGaUwyTXZoR0FwWW1SVGR4Rm82RC1JMHdPVFlfRURnQXJzbkZoLWxhVWRMelQzbVpwZnRWT0YzcjhLN1c0X3Q3Wi1NaEVfeFQ4YkhuYjlaS3BORkdnTk1qQU9Zc2NDT3B5aXVQSHBnZA?oc=5",
       "site": "搜狐网",
       "siteUrl": "https://m.sohu.com"
     },
@@ -557,18 +569,6 @@
       "siteUrl": "https://finance.sina.com.cn"
     },
     {
-      "id": "FL-8cb6d69613a1",
-      "date": "2026-12-25",
-      "dateISO": "Fri, 25 Dec 2026 03:57:26 GMT",
-      "ts": 1798171046000,
-      "scope": "dom",
-      "type": "collapse",
-      "title": "艺评｜《复仇者联盟5》：多元宇宙坍塌与英雄神话失效 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLXpHVzJKUmlNanI5eVRHdHJ6X09OMGtPMFBKM3pSVEo1WWFaTWxQVDhUUVl3YS1DMHg3a3pnSGN3SHpHMUJ1ZmxidjFLcVdxaEFldXVaR2xWbTFVTjI1Q09LOUV4U3ZHVC1RUnpYYW5YVzRZcHNoa3ltZlR6SHp3QmUtVTVhSEkxWEM4?oc=5",
-      "site": "新浪财经",
-      "siteUrl": "https://finance.sina.cn"
-    },
-    {
       "id": "FL-6bab48af8072",
       "date": "2026-12-25",
       "dateISO": "Fri, 25 Dec 2026 03:22:45 GMT",
@@ -593,18 +593,6 @@
       "siteUrl": "https://www.chinanews.com.cn"
     },
     {
-      "id": "FL-b0937e1ed94a",
-      "date": "2026-12-25",
-      "dateISO": "Fri, 25 Dec 2026 03:01:16 GMT",
-      "ts": 1798167676000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "十个关键词，回望会宁 5.8 级地震震后十日 - 中国日报网",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pMWQ1SkRCRlR1cGVjUkVPNUF0QUJncWd1elNYMGRvNDdrdmZTaVYzUEhMaUhNb0c5cmo3bVlUQzFMNlA0T2lJU2ZsUnBVc3ZkNGp1R0dobTdLRmIxb3pJSWZkeGNpd2RnSDhqZGFpelVGel9uSUZhcjIxVQ?oc=5",
-      "site": "中国日报网",
-      "siteUrl": "http://cn.chinadaily.com.cn"
-    },
-    {
       "id": "FL-8b26ffb7520a",
       "date": "2026-12-25",
       "dateISO": "Fri, 25 Dec 2026 02:24:03 GMT",
@@ -615,6 +603,18 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3Zkc5X1E1akMydmJBdkI2MmFVM09EVjJNaDl6QjdaYk5MUlo0dEVuQmNFUGJXVU44SXBIdHpqUGJKbjd6eGFTc3QyRkVCVzNyUTBDcUZHSldUeTNTMnl3SWxkQ2c?oc=5",
       "site": "湖南红网",
       "siteUrl": "https://news.rednet.cn"
+    },
+    {
+      "id": "FL-9fd69a208ea5",
+      "date": "2026-12-25",
+      "dateISO": "Fri, 25 Dec 2026 02:19:00 GMT",
+      "ts": 1798165140000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "十个关键词，回望会宁 5.8 级地震震后十日 - 上观",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OMWFlZFNzTC1hOHlUbl9KRkc3YmF2bS1Eck93aDUxQWtYdHA4cXZ6MnVEdFpKVUlNbEVKbXZPWVZBVkJiazk2MFhDcC11dl92LTl0Y19haFhoUQ?oc=5",
+      "site": "上观",
+      "siteUrl": "https://www.jfdaily.com"
     },
     {
       "id": "FL-d6dcce220ef3",
