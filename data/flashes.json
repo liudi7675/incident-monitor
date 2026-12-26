@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-26T16:56:46.699Z",
+  "updated": "2026-12-26T20:39:20.047Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
+    {
+      "id": "FL-c5d033246568",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 23:46:28 GMT",
+      "ts": 1798069588000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "尼泊尔新增认定541名泥石流灾害失联者死亡 - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5WjRpdnN5QkF5RG5udy1vV1ZEQ1Y5VE1XQW5nT01LZWd0MktwSHpUZlM2U1lTQk5mVlM3RWFNR0lDZkN2MU1XWTZmbFhidjFIa3hvVWlkd2syaDNKV2RPUzFmSDd1ZmU3?oc=5",
+      "site": "央广网",
+      "siteUrl": "https://news.cnr.cn"
+    },
+    {
+      "id": "FL-b22e3b2908a4",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 23:45:31 GMT",
+      "ts": 1798069531000,
+      "scope": "intl",
+      "type": "geo",
+      "title": "秘鲁泥石流冲击公路死亡人数升至54人 - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jLVN2dl9RcHJnaThzZmxiUGFwMUphSVptUkU4d1R3aFR0aHlSMkpScmNBQkRYVzNScUpwZlRJajgzeFQwdkJCbGtEWGxKd1ZDZ0RTRzdvc3hfMFNjVnc3QXUxQ3FxU1dK?oc=5",
+      "site": "央广网",
+      "siteUrl": "https://news.cnr.cn"
+    },
     {
       "id": "FL-8f31e1e3d1a7",
       "date": "2026-12-23",
@@ -37,6 +61,19 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxbEJXeGhxVENhcW82NW5sdXpKTU1SWTB0VEszb08yS3Y1NWR1SEhjM1hYa3AxX09vM3ZDZGtiOHhORDY0VGJNSENsd1d5YUtmYzlsM1NLZzZSX1RwNEpCREVobTcxWk4xQ0NvV0ZydEprVHcza05TYW93VHY4SkE?oc=5",
       "site": "人民日报",
       "siteUrl": "http://paper.people.com.cn"
+    },
+    {
+      "id": "FL-EV-f283a898090a",
+      "date": "2026-09-02",
+      "dateISO": "Wed, 02 Sep 2026 07:00:00 GMT",
+      "ts": 1788332400000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "西藏吉隆泥石流灾害已致21人遇难541人失联 抢险救援和应急处置有序开展 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qZG8zN2RWbWVYVEpkMWs5LXJpRGdaLTR6ZXBPTVRhZFMtdXBaVUd3MWNqSnRrQzl1SmV5eDNOT3p1WUgtdUkzOEVoV1pNcjZ0SlhUbTN4THBDOVlTNF84QjFlLUpTZ3h4TjhHSkRyTFZoV0JhaWFV?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn",
+      "related": 13
     },
     {
       "id": "FL-ac49b82aee96",
@@ -75,6 +112,30 @@
       "siteUrl": "https://www.news.cn"
     },
     {
+      "id": "FL-2c58a729c425",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 02:35:04 GMT",
+      "ts": 1798079704000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "多学科全力救治 甘肃会宁地震部分伤员已转入普通病房 - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZRzdWQ09VdlFzVnJnSkFDTmZjNzg3Y29xQnNzTGRXbld0YVhnandkRVBrOXdLYWZFNXd6MGpfSE1aUlVPWldDTUM0cjlULWlwWEo0R3ZSWHZhdkdWSWhxa0N5YjBIYWFLLVNvNzNOaHpzUQ?oc=5",
+      "site": "央广网",
+      "siteUrl": "https://news.cnr.cn"
+    },
+    {
+      "id": "FL-566061d4c5be",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 00:57:00 GMT",
+      "ts": 1798073820000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "【中央媒体看甘肃】会宁地震灾区：聚力谋恢复 - 甘肃日报",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uZk9qdTZZazVZZlVZM0N6a09RU1JYLURZSWxFNkdSYkxsUWgtTDZ3RDZNLXIxcHUxSVFnZlBBYkZHUnpDczhOdmQ3OHpGWnhPdWExc1BBOG90QUJIRU5TX0hDTzhzakNaTlB3Q0VzVXhrWmM?oc=5",
+      "site": "甘肃日报",
+      "siteUrl": "https://gansu.gansudaily.com.cn"
+    },
+    {
       "id": "FL-EV-18d9b0620c3d",
       "date": "2026-09-10",
       "dateISO": "Thu, 10 Sep 2026 07:00:00 GMT",
@@ -88,27 +149,14 @@
       "related": 1
     },
     {
-      "id": "FL-EV-f283a898090a",
-      "date": "2026-09-06",
-      "dateISO": "Sun, 06 Sep 2026 07:00:00 GMT",
-      "ts": 1788678000000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "西藏吉隆泥石流灾害已致43人遇难 519人失联 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XN003bFBVNjVHZTJrZ2VVN2JMaFVWMUlLbTBzQjZSQUhCWi1kTFhlcVlxc3ZCS2hVWFNkY2RyNV9lZVEtUnhPSDRQc2M4dndBS0prOHdnUEF4ejd5cXpnbUtZSTZUWmlyNGJrcUh6bzF6MVE0ODF3?oc=5",
-      "site": "新华网",
-      "siteUrl": "https://www.news.cn",
-      "related": 14
-    },
-    {
       "id": "FL-f2adc25fba20",
       "date": "2026-12-26",
-      "dateISO": "Sat, 26 Dec 2026 15:07:56 GMT",
-      "ts": 1798297676000,
+      "dateISO": "Sat, 26 Dec 2026 20:22:51 GMT",
+      "ts": 1798316571000,
       "scope": "dom",
       "type": "geo",
       "title": "四川发生3.9级地震 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQnY3Zklka2MxWHdFb0ZlWFBoTlp2RVFyR1hacFliRjdjU3A4dnFOVFZpU1l1Z3JlN28tZ1l0RUpJd2FIamlHeW5ycWp4cDF6UnE5LWxzcXM1SWxnUHg2eVE1QVFtVl9XVE5RQWpkT1FVRzhxZ1B0N3JCZGludkV2ZnJxUGNzZ0RZNnNjWW5wVEJ2U1NfMXBxOEM3Qi1LNWIzTzNVTmprdzJOQlFpV1RQQWpHRVhTNmxNYUpKUkVPYTN5MWVVeXU1blY2TGpSUy1pM2lQWXBWVU8?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLUxvdXZ3bXlvRHdRaUtJbmJ4VDVaMS12d2ZKWlVtUFM4eFRMbzFUVEJjTUhLaXZqSUtxTEFqTTlEdkNrQUl4Z3BNQU9aZFo4RVk5VVdwcDNPdzBsdUxteml2ODZGZUV4VU1CbXBrRVhxVVJSMDFpeDB5dzlNTmlkS3lxb0VIRUtfZE4zTVYtOGtnWEd4RGo0dE1FdE5zVFZIUHNtYVdxeXg5Ym84TnRubUZEZUJjUW5pSlZMLWdWLU8wN2pwQXdiYWJVSG95SGI3dlNnUjE4d1Y?oc=5",
       "site": "新浪财经",
       "siteUrl": "http://finance.sina.cn"
     },
@@ -123,18 +171,6 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTk51R3d0Ry0zLXJpRlgtbkJyWUQ0QjlHdzluQW4zT1JhR3I3YTVuTWg3UzdSaHoyMHdxcDZCb1NHcHkzUWxPMG9lVEZyOEo3V2h4Y0pHUXgtNW5nd2xLUkxjbmRmV0V6ZU9yYzZHRHlqQXV4Vm9nb2h2TFkyVjdoZjRQZ1JLZ3JMc1hhVA?oc=5",
       "site": "搜狐网",
       "siteUrl": "https://m.sohu.com"
-    },
-    {
-      "id": "FL-2644d4874858",
-      "date": "2026-12-26",
-      "dateISO": "Sat, 26 Dec 2026 14:11:23 GMT",
-      "ts": 1798294283000,
-      "scope": "dom",
-      "type": "weather",
-      "title": "新疆阿克苏地区暴雪出现货车侧翻交通事故，警察路过及时救援出被困者。荒僻山区遇险情，警察救援暖寒冬。 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91RTZQRDQ2OHJPbUVJUWFJVnkzSGMtbDRfY2xsbDhYTHVZdmoycmRiTHZuODItUVJUeWdoNktLczNLSUdzaU5zVm45eGRGUjA4VGZ2WGFUTEY1Z2NLb3BZbjI3UjdFZDNuOFZUN2lXcHlfdw?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://k.sina.com.cn"
     },
     {
       "id": "FL-87541da47a57",
@@ -161,16 +197,28 @@
       "siteUrl": "https://www.chinanews.com.cn"
     },
     {
-      "id": "FL-0fe1098a5c8c",
+      "id": "FL-611f0804bc09",
       "date": "2026-12-26",
-      "dateISO": "Sat, 26 Dec 2026 12:05:01 GMT",
-      "ts": 1798286701000,
+      "dateISO": "Sat, 26 Dec 2026 11:28:01 GMT",
+      "ts": 1798284481000,
+      "scope": "dom",
+      "type": "collapse",
+      "title": "昭通大关成功避险一起崩塌灾害，自然资源部通报表扬！ - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZEM3Ynp6SllyUDJuR1lzUHRDZktQVTVRVmtweW1IV1Fad0tWMlFSV1dvSnZfZExPNXRpUVE3ZDN2M1lZWk4xVVJBYklmdUJKbHlkTVlsVFU4OTlWSUdnd1llU2NGaERmRmhXMkFwQ2xtX1B1TzdadjhyVUJUVy04VjN0Si1wLVRubzlUZA?oc=5",
+      "site": "搜狐网",
+      "siteUrl": "https://m.sohu.com"
+    },
+    {
+      "id": "FL-3c0fe2833fa6",
+      "date": "2026-12-26",
+      "dateISO": "Sat, 26 Dec 2026 11:22:48 GMT",
+      "ts": 1798284168000,
       "scope": "dom",
       "type": "geo",
-      "title": "四川泸县发生4.5级地震 中国地震局启动四级应急响应 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYdlJXajlsclhyNDlycDItblI3NUhBdmtVRm84UUJwNlRrNlRha0dsY1ZkSGVJTFZHWDdXQ2x6WTR3aVJ2dExhdlliVQ?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://wap.cj.sina.cn"
+      "title": "四川泸县发生4.5级地震 中国地震局启动四级应急响应 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tUU91WDdoalh1TDBfdExJWVg2cmx2bVZjenprWm5aR0NKRzF4LS11bEpOQWVFS2c3aVF5dmt6bUJiSkRWZEswY0U3OTMyRFpnZU5Id1JGS252VXRlYVJoZ3lVdWpoOVlv?oc=5",
+      "site": "中国新闻网",
+      "siteUrl": "https://www.chinanews.com.cn"
     },
     {
       "id": "FL-ccf939f91adc",
@@ -197,18 +245,6 @@
       "siteUrl": "https://www.thepaper.cn"
     },
     {
-      "id": "FL-d9c06fa45cdd",
-      "date": "2026-12-26",
-      "dateISO": "Sat, 26 Dec 2026 10:48:00 GMT",
-      "ts": 1798282080000,
-      "scope": "intl",
-      "type": "fire",
-      "title": "每周图片精选（12.19-12.25）| 秘鲁泥石流、俄乌临时停火、超级月亮、岁末演出 - 中青在线",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTWlUwcV9wMkdCazVucFd0MjJSUW15MzQtanZvSktOalBERzI0RGEtY3RPOFdCUGdBdEN1SkpQcWdIYVNKUnlSOW9VSFlNajRBeVZFdGtmcWkyaXdkMUNVZTd3TXhnc3lfV3lvSW5YUkItRGw2al8yYg?oc=5",
-      "site": "中青在线",
-      "siteUrl": "http://m.cyol.com"
-    },
-    {
       "id": "FL-3e06e37e81bc",
       "date": "2026-12-26",
       "dateISO": "Sat, 26 Dec 2026 10:20:56 GMT",
@@ -221,6 +257,30 @@
       "siteUrl": "https://m.sohu.com"
     },
     {
+      "id": "FL-d4f565cd0a43",
+      "date": "2026-12-26",
+      "dateISO": "Sat, 26 Dec 2026 10:18:35 GMT",
+      "ts": 1798280315000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "刚刚，四川突发4.5级地震 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxRjIxLTVRRzhHY0tMeWFKdUt3WkVhSEFNc2ZqQjk1akZ4YU5tS2VLTlZ2eThxTG1KQ2VxRG1ZaEMwWVRaV1ZUeWhnYjM?oc=5",
+      "site": "凤凰网",
+      "siteUrl": "https://feng.ifeng.com"
+    },
+    {
+      "id": "FL-fdcdbfb9a6a8",
+      "date": "2026-12-26",
+      "dateISO": "Sat, 26 Dec 2026 10:00:00 GMT",
+      "ts": 1798279200000,
+      "scope": "intl",
+      "type": "fire",
+      "title": "每周图片精选（12.19-12.25）| 秘鲁泥石流、俄乌临时停火、超级月亮、岁末演出 - 中国青年网",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tQVh3X19jaVQwWkZnQkppUFRZV19iQmctY01XY3VCVWdnUTl1cy1wX1VxN0p2MF9PdDEyVTR5OGk0NDJoNGZTWFZqNEl5X0ljQV9rMVJCdk5SNTJTQWVrSGNYZkdHVGN1clBV?oc=5",
+      "site": "中国青年网",
+      "siteUrl": "https://picture.youth.cn"
+    },
+    {
       "id": "FL-33feee459611",
       "date": "2026-12-26",
       "dateISO": "Sat, 26 Dec 2026 09:51:16 GMT",
@@ -231,18 +291,6 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfc2hld3RMR281UXBjYURKTTRJXzRGVWJoeVNOc2VpTkZvMTJ0MVFBWVpJc0h0LWtlZHlRR1Q2ZWFYRHhLNTczYkx3Zmg?oc=5",
       "site": "凤凰网",
       "siteUrl": "https://news.ifeng.com"
-    },
-    {
-      "id": "FL-17b819a1163b",
-      "date": "2026-12-26",
-      "dateISO": "Sat, 26 Dec 2026 09:46:51 GMT",
-      "ts": 1798278411000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "四川泸州4.5级地震 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSHpQSXVMbWJYTXBOSU9iM1c0d0JaSkpfSjk0N3N6eVp5RzR1eUdGdXN6OWVqLXB5czR3cWhxRDUwdmdab3B6NTBNUmphaGVTUlJ1QTlhV25WdnVpNXEtR1FqOXpOS3NwTVl5bVJPXzZaMU1VOXd6Y0dVZjR6VHRvVVpoeGdpYVJYanZRQg?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
     },
     {
       "id": "FL-0bba7dbcff3c",
@@ -293,16 +341,16 @@
       "siteUrl": "https://www.thepaper.cn"
     },
     {
-      "id": "FL-8974795e7676",
+      "id": "FL-44828407f78c",
       "date": "2026-12-26",
-      "dateISO": "Sat, 26 Dec 2026 09:21:00 GMT",
-      "ts": 1798276860000,
+      "dateISO": "Sat, 26 Dec 2026 09:20:00 GMT",
+      "ts": 1798276800000,
       "scope": "dom",
       "type": "geo",
-      "title": "四川泸州市泸县发生4.5级地震，重庆有震感 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlB4a3R2MWxTWkQ3aGFuS3FNRV9qazJSTnhqblVzTEpqcWZZdG5rQW9GWXBWLXJLY1o0bTRWeTc0NV84OEJ0bDE1eHFLWHlwclIyNFBIRlpFOXRCMlFXaW16d2hvcWFXUThRUThzQjFMX1Z2VkpWWWV1Y1FGRXhsNjc2Wk5YZ1lQ?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
+      "title": "四川泸州市泸县发生4.5级地震 震源深度10 千米 - 中安在线",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qdGJWUXNRXzRiVXdrTFhIYW01OWF4UVNhMlB1czRjWVBtcUVualpua3B6ZHVZVWgzeFlyeVhTb2xYTHVPRWU1MjNsTEhMS0RvWGh6Zk9rQl9kQQ?oc=5",
+      "site": "中安在线",
+      "siteUrl": "https://h5.anhuinews.com"
     },
     {
       "id": "FL-52e2df4012d5",
@@ -341,18 +389,6 @@
       "siteUrl": "https://www.jiemian.com"
     },
     {
-      "id": "FL-1569d7e0d89a",
-      "date": "2026-12-26",
-      "dateISO": "Sat, 26 Dec 2026 07:38:00 GMT",
-      "ts": 1798270680000,
-      "scope": "dom",
-      "type": "fire",
-      "title": "甘肃会宁地震灾区：烟火升腾 生活有序 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNlJfUm9zVVo1MEdia3pXTWdTMGU4TVJKRjZxTDVJTHBpcWFUYVVuQ2UzVHFOaldpMjZhZHNib1kwWmQycFlMdkdkOU1yU1VkVjRQUmUxRmFqWlBsYVRzTHlpMkJaalVXZ09rdW1Fakh5bm1RTjg3NjA1bm1RWnhQbll6Tm1lMHlx?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
       "id": "FL-e11ca50d46b8",
       "date": "2026-12-26",
       "dateISO": "Sat, 26 Dec 2026 06:57:01 GMT",
@@ -389,18 +425,6 @@
       "siteUrl": "https://www.thepaper.cn"
     },
     {
-      "id": "FL-6379e40dab51",
-      "date": "2026-12-26",
-      "dateISO": "Sat, 26 Dec 2026 05:29:00 GMT",
-      "ts": 1798262940000,
-      "scope": "dom",
-      "type": "weather",
-      "title": "寒潮夜航盲吊救8人！还原“南海神鹰”30分钟生死救援 - 珠海网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NcC1DY05rN1BreDBVZF9LUWtoMWlLRk1nZ0FDaldSOTV3bktoYWc2bjJCS25HNHo1ZDZ0NngtNW9HVF9MTkV1S3NsQ1hHdUJmQWFYcTdqWWk0TXdoUWNRRGpkZHlJdDBQNGRseG9Db2I4aW0ySXdZ?oc=5",
-      "site": "珠海网",
-      "siteUrl": "https://pub-zhtb.hizh.cn"
-    },
-    {
       "id": "FL-019c62f4c618",
       "date": "2026-12-26",
       "dateISO": "Sat, 26 Dec 2026 04:40:36 GMT",
@@ -435,30 +459,6 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxcy1rYWY2dkw1VmlIRDBJX2FLVEFjU0xUcTcyZWdxQ2VYc3Mxc2k5eVJoejE2emtBS1Jld2VOWmhqQjd0Zjg5M2dIUXVTaVNVaXQxUEotNWd4a2lrY0RkamZrR0J1SVpw?oc=5",
       "site": "中国新闻网",
       "siteUrl": "https://www.chinanews.com.cn"
-    },
-    {
-      "id": "FL-92b10e400f9b",
-      "date": "2026-12-26",
-      "dateISO": "Sat, 26 Dec 2026 03:35:11 GMT",
-      "ts": 1798256111000,
-      "scope": "dom",
-      "type": "fire",
-      "title": "甘肃会宁地震灾区：烟火升腾 生活有序 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rR1Y0MmtpMjBlQ1lEb1N0V2JRLTlhVC1WWlNWX3RyeHhiWGt3a21KVlIyUDZvcm40Q2Z0aXUzd2M1U2NHSUNmVkJWRXU?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://news.ifeng.com"
-    },
-    {
-      "id": "FL-66dda0a69e5b",
-      "date": "2026-12-26",
-      "dateISO": "Sat, 26 Dec 2026 03:09:33 GMT",
-      "ts": 1798254573000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "从被动科普到现场宣教 甘肃地震局把安全课堂搬进安置点 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5tRzRzUXduNHJQT1M5eU5iWXBRMGY0emd6M1BHd3VPeGg0MXhockxrSzhPMWpOcGpKdVAyV3N0OUZNM1VGSUptZ1dyVk0?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://news.ifeng.com"
     },
     {
       "id": "FL-5b5ec585d8f8",
@@ -653,18 +653,6 @@
       "siteUrl": "https://www.chinanews.com.cn"
     },
     {
-      "id": "FL-55ef67d2063c",
-      "date": "2026-12-25",
-      "dateISO": "Fri, 25 Dec 2026 03:02:03 GMT",
-      "ts": 1798167723000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "十个关键词，回望会宁5.8级地震震后十日 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jMzR6dWstdWJELS05UHo2TmFwU19ORE9GOGFvaTFndmh6eDVaN2Rvb0xCaGczcEpBMWNvWVNiMThMNnFKeV9BUUM0Y1J1YVVJUlVfVDlMRFJxSkVOUFp6RUJwem9FZnBm?oc=5",
-      "site": "中国新闻网",
-      "siteUrl": "https://www.chinanews.com.cn"
-    },
-    {
       "id": "FL-d6dcce220ef3",
       "date": "2026-12-25",
       "dateISO": "Fri, 25 Dec 2026 02:06:00 GMT",
@@ -711,6 +699,18 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxVXdSaldVOTl3MVVfbE5MQjVsWGszZTdETkFqRTBCMUg3bGFQY0YzMmlwbVpvZU5naTBFZ3pwSlFHQWlrekJOVVFxa3JGcmVqYjN0Y0hia0h5U2ZUZDI0djlrdktQU3EycngzekZvM2FiWXc?oc=5",
       "site": "甘肃日报",
       "siteUrl": "https://gansu.gansudaily.com.cn"
+    },
+    {
+      "id": "FL-b760e3d0ed95",
+      "date": "2026-12-25",
+      "dateISO": "Fri, 25 Dec 2026 00:03:30 GMT",
+      "ts": 1798157010000,
+      "scope": "intl",
+      "type": "weather",
+      "title": "刚果（金）首都强降雨致至少115人死亡 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVd0J3cE8td1h3TWxDbjYzNFBnRF9VWDZyLUQtVHhWY0RybGw2MHhTeFJodUNxZnpiakFqckVWdDF6RXBKTmxnSkhMWldaWGFwQVZ5UDNQTXVMcmNTXzBRSE9xMHJBRFEz?oc=5",
+      "site": "中国新闻网",
+      "siteUrl": "https://www.chinanews.com.cn"
     },
     {
       "id": "FL-d1735bd3f92a",
