@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:49:33.891Z",
+  "updated": "2026-12-27T18:43:23.618Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
@@ -51,16 +51,16 @@
       "siteUrl": "https://news.cctv.com"
     },
     {
-      "id": "FL-ce81dc47227e",
+      "id": "FL-5e51731586fc",
       "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 12:46:00 GMT",
-      "ts": 1798116360000,
+      "dateISO": "Thu, 24 Dec 2026 10:44:52 GMT",
+      "ts": 1798109092000,
       "scope": "dom",
       "type": "geo",
-      "title": "会宁5.8级地震｜十个关键词，回望会宁5.8级地震震后十日 - 甘肃日报",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlM0IyZE43M2NvdnYybkZ4VGtiSHYtQU1weHRJUktBOHJEOFlqWlUzeW9UMTA3Y29YQ2hEdDJBUVl5RHpHWmRjQmc5V0R6T1NyQU84NHZ3ZVhfNGFjRm1JNkM3UENDY3ZUWWd5aGxXUTBEUzQ?oc=5",
-      "site": "甘肃日报",
-      "siteUrl": "https://gansu.gansudaily.com.cn"
+      "title": "十个关键词，回望会宁 5.8 级地震震后十日 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZUhESEtMRG1SakRLUWZtU1Jwd1dhQm56UTRNX1d1RjQyWGFPWlk1LUlvT0ViVGMwX0F0NmpTY0R0bGM4ZnhDaTlYd2JsalluOXFmMExyQTdDbEZLZUxpcUJPNVhzTVJKYmE0VU1QXzF3dkZVc3Qteko0UF8tTGMyVTVkRQ?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
     },
     {
       "id": "FL-1d22c1dabc8c",
@@ -100,16 +100,52 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-53bdd2db32c9",
+      "id": "FL-e1bc68b51334",
       "date": "2026-12-27",
-      "dateISO": "Sun, 27 Dec 2026 11:29:47 GMT",
-      "ts": 1798370987000,
+      "dateISO": "Sun, 27 Dec 2026 16:10:41 GMT",
+      "ts": 1798387841000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "四川攀枝花市盐边县发生3.1级地震 震源深度9千米 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qSHFRVzlWWG12U3ZRTmVBS0YyUnNVbTQ0dTJxX0NwR1ZwRWJkWmxEd1NVdlN5eWhPMGpFWEZZREVibk9OWlZVZ2lJUnZTV2RSb1lIdTdZOUZDWXFQUlFwcE9KNTB6UmFt?oc=5",
+      "site": "中国新闻网",
+      "siteUrl": "https://www.chinanews.com.cn"
+    },
+    {
+      "id": "FL-3597394a1b7e",
+      "date": "2026-12-27",
+      "dateISO": "Sun, 27 Dec 2026 15:58:44 GMT",
+      "ts": 1798387124000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "山呼海啸的呐喊声都为你而来，王楚钦真棒，这就是竞技体育带来的精神力量 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zSWppNkNwd3I1OUJscGUzUmhkV0dvYlpYNG15ZmVBVk1paGtKSkRpZW54STJKX2FJdGs1Q2FzMUItRWtNd1Rjc1RwOE9scFg5RVRCYTNvOGI1VG5wX3BVMFpFOWYtczBzN1NjTjVWYkgwbjA?oc=5",
+      "site": "新浪网",
+      "siteUrl": "https://k.sina.com.cn"
+    },
+    {
+      "id": "FL-558ddc9dd859",
+      "date": "2026-12-27",
+      "dateISO": "Sun, 27 Dec 2026 10:40:19 GMT",
+      "ts": 1798368019000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "云南玉溪市峨山县附近发生3.5级左右地震 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oc1hWNERmalA1dWV5VkgwMkgzUkpNR3lpekpXaG05YzUwTk5pSHNnX25zY0UxOFZIRlU1dE5nSGpkNUVxSlRfMktPQmRfQ3dmTkIwU3g5MVZ0dU5LZ3lfRm9sWQ?oc=5",
+      "site": "东方财富",
+      "siteUrl": "https://emwap.eastmoney.com"
+    },
+    {
+      "id": "FL-d97b2ef045f3",
+      "date": "2026-12-27",
+      "dateISO": "Sun, 27 Dec 2026 10:23:32 GMT",
+      "ts": 1798367012000,
       "scope": "intl",
       "type": "weather",
-      "title": "寒潮席卷日韩两国：北海道暴雪致550趟列车停运；首尔体感温度低至零下20.8℃，有人脸上贴暖宝宝抗寒 - 极目新闻",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xd1J5Uy1uWWVOTWZWUTA2SUZHU3RaLUFTVnJ3dlRCWlRRV0NBaFJna29nZzNlYWlSNExRS1ZfNTdMaUEzdjV2bmxoWGhNMU1qZk1Rc2RrN084Mms?oc=5",
-      "site": "极目新闻",
-      "siteUrl": "https://www.ctdsb.net"
+      "title": "寒潮席卷！北海道暴雪550趟列车停运，首尔体感温度低至零下20℃，市民脸上贴暖宝宝 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vN25ZVEp4djZYUXhJS0g0X180bEFuaDJPU3lHU3d6X0c3aUhlT2N1cS02dXlZTE5nWWxtWURod1pOWlJWWEVYMnZRZjI?oc=5",
+      "site": "凤凰网",
+      "siteUrl": "https://news.ifeng.com"
     },
     {
       "id": "FL-73d5170ccb4e",
@@ -172,18 +208,6 @@
       "siteUrl": "https://h5.anhuinews.com"
     },
     {
-      "id": "FL-fa9d0fa5944a",
-      "date": "2026-12-27",
-      "dateISO": "Sun, 27 Dec 2026 05:37:18 GMT",
-      "ts": 1798349838000,
-      "scope": "dom",
-      "type": "weather",
-      "title": "暴雨阻桥魏劭渡口重逢小乔，训斥军棍却先问没受伤吧 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWQVllaDRERU9uQ291SVhDUXotTy1qeUxXX05YX1BNb3k4ZDRYOERNOHRDSVdJSmRzN3hPTHdFc0tKOFJOVkxBSElBZUR4c2tlYUtvN3ViamluaWdhTkc3UzRWUVc3QUtiaTlTa1A1NFFacnc?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://k.sina.com.cn"
-    },
-    {
       "id": "FL-71f260773f6d",
       "date": "2026-12-27",
       "dateISO": "Sun, 27 Dec 2026 04:17:08 GMT",
@@ -232,18 +256,6 @@
       "siteUrl": "https://m.sohu.com"
     },
     {
-      "id": "FL-558ddc9dd859",
-      "date": "2026-12-27",
-      "dateISO": "Sun, 27 Dec 2026 02:26:00 GMT",
-      "ts": 1798338360000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "云南玉溪市峨山县附近发生3.5级左右地震 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pcktVRE5iYlZUWkNWWlNzMlhYZDJ2czRQVWpPSHNJeVZxWTRWd3UtMlBVbWlLemlNcFhiTEI4d3VsemR4TWZlbEROdVVoWll6TVA4THdYNXlWeUl3SEhXWA?oc=5",
-      "site": "东方财富",
-      "siteUrl": "https://wap.eastmoney.com"
-    },
-    {
       "id": "FL-136734627b05",
       "date": "2026-12-27",
       "dateISO": "Sun, 27 Dec 2026 00:54:00 GMT",
@@ -278,18 +290,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03R2ZPRzBwMVQ1c2x4R0JXUmIyRTlLNzZVYklHV1JhVmpLRXNyaWJ3TldTV3ZEa1Q4MGFUVnFmcHBDcnlpdWNOME1sUzhWaGtqV0gteEpmMDlBZw?oc=5",
       "site": "上观",
       "siteUrl": "https://www.jfdaily.com"
-    },
-    {
-      "id": "FL-0687aa9e9b7d",
-      "date": "2026-12-26",
-      "dateISO": "Sat, 26 Dec 2026 20:51:41 GMT",
-      "ts": 1798318301000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "西藏巴青：受地震影响的异地复课学生放假回家 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1TTBBWEJUY3dlZHZjQktZbC1IejVXaThIVUt0THF5b2tnU3hZRGxHcUEwWVluU2JTeWxXbzI5NHR5ZG9mQ0xhVWRxSGptSm55RUNLQ2Nhd3hrc19JT1VYYVprN1dpMUdQS0NaZDNROG5JMWxVRVhKOQ?oc=5",
-      "site": "央视网",
-      "siteUrl": "https://news.cctv.com"
     },
     {
       "id": "FL-f97cbf4e6576",
@@ -364,18 +364,6 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-fdcdbfb9a6a8",
-      "date": "2026-12-26",
-      "dateISO": "Sat, 26 Dec 2026 10:00:00 GMT",
-      "ts": 1798279200000,
-      "scope": "intl",
-      "type": "fire",
-      "title": "每周图片精选（12.19-12.25）| 秘鲁泥石流、俄乌临时停火、超级月亮、岁末演出 - 中国青年网",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tQVh3X19jaVQwWkZnQkppUFRZV19iQmctY01XY3VCVWdnUTl1cy1wX1VxN0p2MF9PdDEyVTR5OGk0NDJoNGZTWFZqNEl5X0ljQV9rMVJCdk5SNTJTQWVrSGNYZkdHVGN1clBV?oc=5",
-      "site": "中国青年网",
-      "siteUrl": "https://picture.youth.cn"
-    },
-    {
       "id": "FL-bbd37fe6ab51",
       "date": "2026-12-26",
       "dateISO": "Sat, 26 Dec 2026 09:34:00 GMT",
@@ -386,6 +374,18 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XSTk4TWhFbEhKN2JsWmowT0ZVdFYxeFNFM3E5ZkVNSDBzeVpXczN2UndEOGJlTm00VFZMbTRQYm9KTUdLbDJTdU1pdzNIZk1la3ZBSVFuTThpRGl4RnhRS21oaFJwSVdNVERSX3R4c21fQQ?oc=5",
       "site": "京报网",
       "siteUrl": "https://xinwen.bjd.com.cn"
+    },
+    {
+      "id": "FL-74b4e500935b",
+      "date": "2026-12-26",
+      "dateISO": "Sat, 26 Dec 2026 07:58:00 GMT",
+      "ts": 1798271880000,
+      "scope": "dom",
+      "type": "fire",
+      "title": "甘肃会宁地震灾区：烟火升腾 生活有序 - 中国网",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ycS1tLTd3cUZYdWMyc2JBS1E1blNIeDRENjJhZWJneTd2N2VfUl8taUhHa1JSLUVubnJoSS11THFJLUVkQXF3VjVna2ZJdlY2MThPSkZPUXR6SDRHcUNfVERzaDFNdkFnVDBPemI2RQ?oc=5",
+      "site": "中国网",
+      "siteUrl": "http://www.china.com.cn"
     },
     {
       "id": "FL-26408913f238",
@@ -542,7 +542,7 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVi1IZmJMTUdVZFAwTFp1OHJqQWRmWmNxdl9Wb2ZjZ1NfQ0RpM2FyQ1FkQmwxSU8yZEJBX1l6WmhKZXQ1YVFNMURfTE9jRTBEdnQxX2lqMkNycUJ6bE1fTG5rUmlLc2d3d0VWMzQzMmJ6ZkgwLXNUbW1QNUJqVGFMYg?oc=5",
       "site": "人民日报",
       "siteUrl": "https://paper.people.com.cn",
-      "related": 18
+      "related": 19
     },
     {
       "id": "FL-469ac8a542b8",
