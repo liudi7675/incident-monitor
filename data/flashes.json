@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:43:23.618Z",
+  "updated": "2026-12-27T22:47:17.373Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
@@ -13,6 +13,18 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zdkxRblNKbk1zZG5teTZaMGFUdzVXTnVHbklBQS1aM1A2dnp0MlE4eERfcUU2LUw3MzZHMVgzMU52aGdXZkwtOVk2VEZoTk5GdXRpNjc5SFVLNzRFbC1lU1EzNEZuTC0xX3ZzZHF0YTNhcHBLY3BzcHY0TWs1ZXM?oc=5",
       "site": "新华网",
       "siteUrl": "https://www.news.cn"
+    },
+    {
+      "id": "FL-221aabdbc279",
+      "date": "2026-12-15",
+      "dateISO": "Tue, 15 Dec 2026 01:18:46 GMT",
+      "ts": 1797297526000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "行政长官岑浩辉致函甘肃省领导慰问地震灾民 - 国务院港澳事务办公室",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkRWRQSEV6SEVxdC1UczFDdDcyYThyTndtcUtyVWpJemp6YnZDMmlMOVRfM3AyN3RoNmJkRFpXTHVwTGF5aklhZ0s3VC00N3NJaTdjQjQtcjNCNGNyMjNZTGI2MjhucFJsblhrNmxyMHJoOTBkckc2TTF3?oc=5",
+      "site": "国务院港澳事务办公室",
+      "siteUrl": "https://www.hmo.gov.cn"
     },
     {
       "id": "FL-aaa955e1749b",
@@ -124,18 +136,6 @@
       "siteUrl": "https://k.sina.com.cn"
     },
     {
-      "id": "FL-558ddc9dd859",
-      "date": "2026-12-27",
-      "dateISO": "Sun, 27 Dec 2026 10:40:19 GMT",
-      "ts": 1798368019000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "云南玉溪市峨山县附近发生3.5级左右地震 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oc1hWNERmalA1dWV5VkgwMkgzUkpNR3lpekpXaG05YzUwTk5pSHNnX25zY0UxOFZIRlU1dE5nSGpkNUVxSlRfMktPQmRfQ3dmTkIwU3g5MVZ0dU5LZ3lfRm9sWQ?oc=5",
-      "site": "东方财富",
-      "siteUrl": "https://emwap.eastmoney.com"
-    },
-    {
       "id": "FL-d97b2ef045f3",
       "date": "2026-12-27",
       "dateISO": "Sun, 27 Dec 2026 10:23:32 GMT",
@@ -184,30 +184,6 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-ad2c172d5445",
-      "date": "2026-12-27",
-      "dateISO": "Sun, 27 Dec 2026 07:15:11 GMT",
-      "ts": 1798355711000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "超强厄尔尼诺导致南美多国天气异常，强降雨引发泥石流致重大人员伤亡 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0taXhQcU5zelMtcmJwYkpSZTJ6bEdud3lPdlFMRlZOWTR5eERqRkVTeUNuOWZqNGdJTTU5RzU2UTJjQTg0LXNMdXN5TTc?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://feng.ifeng.com"
-    },
-    {
-      "id": "FL-c6e200b13091",
-      "date": "2026-12-27",
-      "dateISO": "Sun, 27 Dec 2026 06:42:00 GMT",
-      "ts": 1798353720000,
-      "scope": "intl",
-      "type": "geo",
-      "title": "印尼马鲁古省附近海域发生5.3 级地震 - 中安在线",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtZmZQeDduQzlYSWZHU0ZUVDgyRFFZLUdTV2tIOVllTl9XbG1QM3FxTmlHNy1uaHJLd1lEM2NKUWZGOEJDNWdwNjR5SHBiUVYwelBaVkNBb2Rydw?oc=5",
-      "site": "中安在线",
-      "siteUrl": "https://h5.anhuinews.com"
-    },
-    {
       "id": "FL-71f260773f6d",
       "date": "2026-12-27",
       "dateISO": "Sun, 27 Dec 2026 04:17:08 GMT",
@@ -232,18 +208,6 @@
       "siteUrl": "https://news.cctv.com"
     },
     {
-      "id": "FL-798dea88e20a",
-      "date": "2026-12-27",
-      "dateISO": "Sun, 27 Dec 2026 02:57:21 GMT",
-      "ts": 1798340241000,
-      "scope": "dom",
-      "type": "geo",
-      "title": "刚刚，云南峨山县发生3.3级地震 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCb1k4ZW5BZnlBUHlYQmpxSXRRN0hLQld5QVRKSHdkM29lTkFjTUZxXzcyalVNMDVzRHR0NmN1OHRVTHMwZVJ0UnVaaU4?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://feng.ifeng.com"
-    },
-    {
       "id": "FL-7a668b926327",
       "date": "2026-12-27",
       "dateISO": "Sun, 27 Dec 2026 02:37:22 GMT",
@@ -254,6 +218,18 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa2dVWFpjdmJaamVMYzlkMXlJQXU4SkFKOVFWdEhLdnpQZENTcUdTcnZoZmRxdGtSZ1hEOVdTR2E0aHVkbWs1VW8zRXlnZHZRWmF5N09ZNC00SGhfTUxWZ0hnc3FLXy1CXzNYS2ZYOGd0MnF3TXVRVUtSSk5QbE9MQWdqaVpFQzg5QnRuQQ?oc=5",
       "site": "搜狐网",
       "siteUrl": "https://m.sohu.com"
+    },
+    {
+      "id": "FL-558ddc9dd859",
+      "date": "2026-12-27",
+      "dateISO": "Sun, 27 Dec 2026 02:26:00 GMT",
+      "ts": 1798338360000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "云南玉溪市峨山县附近发生3.5级左右地震 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pcktVRE5iYlZUWkNWWlNzMlhYZDJ2czRQVWpPSHNJeVZxWTRWd3UtMlBVbWlLemlNcFhiTEI4d3VsemR4TWZlbEROdVVoWll6TVA4THdYNXlWeUl3SEhXWA?oc=5",
+      "site": "东方财富",
+      "siteUrl": "https://wap.eastmoney.com"
     },
     {
       "id": "FL-136734627b05",
@@ -328,6 +304,18 @@
       "siteUrl": "https://www.chinanews.com.cn"
     },
     {
+      "id": "FL-ccf939f91adc",
+      "date": "2026-12-26",
+      "dateISO": "Sat, 26 Dec 2026 11:20:42 GMT",
+      "ts": 1798284042000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "四川泸县发生4.5级地震，中国地震局启动四级应急响应 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsZ3QydnBNaVpBSGFneTNFRFBIMUQxa28xNHBIWXBHQlhqSlJqcGhkT1VkNEFMcHE4eGtrNGdGblgycHkzamdHN1J5T2Y?oc=5",
+      "site": "凤凰网",
+      "siteUrl": "https://news.ifeng.com"
+    },
+    {
       "id": "FL-4ac60d6e7a5c",
       "date": "2026-12-26",
       "dateISO": "Sat, 26 Dec 2026 10:49:58 GMT",
@@ -376,6 +364,18 @@
       "siteUrl": "https://xinwen.bjd.com.cn"
     },
     {
+      "id": "FL-f2adc25fba20",
+      "date": "2026-12-26",
+      "dateISO": "Sat, 26 Dec 2026 08:00:00 GMT",
+      "ts": 1798272000000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "四川发生3.9级地震 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZzd1dUpZVC1MdTFwemtzWjBZbFU2VnJuTUctblVoZF8zXzVIb0RvQWZBZG1iZlJXdk5hNDRWZWJUbmJOM1paSUpDX3M3cm94bXdrMk82aTFZSFplTnBkOGZEM2hIU2tSVDh2MW1qYUxQYkhabWRmd2YwRHJGSms3LUlFNFZBcXBtd2cwVmZvTFIxeDhKX3Y2eHUyOW5IaFQteDc3eHh1NWVvdm5EN3pFM3RiVHNPS3NEaGFubmJ2aFprTkpLZ0M2M01ySk1iUnl4NlA0WTQtbUY?oc=5",
+      "site": "新浪财经",
+      "siteUrl": "http://finance.sina.cn"
+    },
+    {
       "id": "FL-74b4e500935b",
       "date": "2026-12-26",
       "dateISO": "Sat, 26 Dec 2026 07:58:00 GMT",
@@ -386,18 +386,6 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ycS1tLTd3cUZYdWMyc2JBS1E1blNIeDRENjJhZWJneTd2N2VfUl8taUhHa1JSLUVubnJoSS11THFJLUVkQXF3VjVna2ZJdlY2MThPSkZPUXR6SDRHcUNfVERzaDFNdkFnVDBPemI2RQ?oc=5",
       "site": "中国网",
       "siteUrl": "http://www.china.com.cn"
-    },
-    {
-      "id": "FL-26408913f238",
-      "date": "2026-12-26",
-      "dateISO": "Sat, 26 Dec 2026 07:41:00 GMT",
-      "ts": 1798270860000,
-      "scope": "intl",
-      "type": "weather",
-      "title": "暴雨袭击刚果（金）首都已致115人死亡，厄尔尼诺加剧洪灾风险 - 新蓝网",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rbm1fREhyZ2RES0xHLVFsS1lBUFBzTlF0T282em9PNk1pWE1PMkxrTmlad1R3MG1Oand2TzltdkFUX1BxYjlPcy1nZ3ZjV3c?oc=5",
-      "site": "新蓝网",
-      "siteUrl": "https://www.cztv.com"
     },
     {
       "id": "FL-232587edde39",
@@ -532,6 +520,18 @@
       "siteUrl": "https://www.bbc.com"
     },
     {
+      "id": "FL-a6f383e0dd02",
+      "date": "2026-12-14",
+      "dateISO": "Mon, 14 Dec 2026 02:11:59 GMT",
+      "ts": 1797214319000,
+      "scope": "dom",
+      "type": "geo",
+      "title": "习近平对甘肃白银市会宁县5.8级地震作出重要指示 - 国务院港澳事务办公室",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85NXg3OHBpNGF0UlhzWXNaVFkyOGVFb3ZRdjJpMC1VMFUyM2U0Mkg5dExRZXE0bXp0eEtyUEZUd2twQVFOdGd1V3htMDN0ZFFSRUNDaVhzemdtN0ZpZDM5eWRienN0aGN2aldsMUJ4UmtsVklMTmxQWGpB?oc=5",
+      "site": "国务院港澳事务办公室",
+      "siteUrl": "https://www.hmo.gov.cn"
+    },
+    {
       "id": "FL-EV-f283a898090a",
       "date": "2026-09-07",
       "dateISO": "Mon, 07 Sep 2026 07:00:00 GMT",
@@ -542,7 +542,7 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVi1IZmJMTUdVZFAwTFp1OHJqQWRmWmNxdl9Wb2ZjZ1NfQ0RpM2FyQ1FkQmwxSU8yZEJBX1l6WmhKZXQ1YVFNMURfTE9jRTBEdnQxX2lqMkNycUJ6bE1fTG5rUmlLc2d3d0VWMzQzMmJ6ZkgwLXNUbW1QNUJqVGFMYg?oc=5",
       "site": "人民日报",
       "siteUrl": "https://paper.people.com.cn",
-      "related": 19
+      "related": 18
     },
     {
       "id": "FL-469ac8a542b8",
